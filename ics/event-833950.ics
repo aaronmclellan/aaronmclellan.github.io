@@ -1,0 +1,289 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ESL Challenger League Season 52 - Cup #13 Europe (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3024093@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261203T140000Z
+DTEND:20261203T170000Z
+SUMMARY:Magic 2-0 SAW Youngsters (Group Stage)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026846@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261203T140000Z
+DTEND:20261203T170000Z
+SUMMARY:WRAITH PCIFIC 0-2 Johnny Speeds (Group Stage)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026847@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261203T140000Z
+DTEND:20261203T170000Z
+SUMMARY:PRIVATE 2-0 mouz NXT (Group Stage)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026848@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261203T140000Z
+DTEND:20261203T170000Z
+SUMMARY:Lavked 0-2 Inner Circle Academy (Group Stage)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026849@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261203T140000Z
+DTEND:20261203T170000Z
+SUMMARY:INFINITE 2-0 VELQOR (Group Stage)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026850@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261203T140000Z
+DTEND:20261203T170000Z
+SUMMARY:G2 Ares 0-2 33 (Group Stage)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026851@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261203T140000Z
+DTEND:20261203T170000Z
+SUMMARY:Acend Club 2-0 Balkan Outlaws (Group Stage)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029134@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261203T152000Z
+DTEND:20261203T182000Z
+SUMMARY:mellren 2-1 NT [do not use] (Group Stage)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026853@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261203T180000Z
+DTEND:20261203T210000Z
+SUMMARY:PRIVATE 0-2 Inner Circle Academy (Group Stage)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026854@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261203T180000Z
+DTEND:20261203T210000Z
+SUMMARY:mouz NXT 2-0 Lavked (Group Stage)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026855@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261203T180000Z
+DTEND:20261203T210000Z
+SUMMARY:SAW Youngsters 2-1 WRAITH PCIFIC (Group Stage)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026856@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261203T180000Z
+DTEND:20261203T210000Z
+SUMMARY:Magic 2-1 Johnny Speeds (Group Stage)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026857@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261203T180000Z
+DTEND:20261203T210000Z
+SUMMARY:VELQOR 1-2 G2 Ares (Group Stage)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026858@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261203T180000Z
+DTEND:20261203T210000Z
+SUMMARY:Acend Club 2-0 mellren (Group Stage)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026859@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261203T180000Z
+DTEND:20261203T210000Z
+SUMMARY:33 2-1 INFINITE (Group Stage)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026860@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261203T180000Z
+DTEND:20261203T210000Z
+SUMMARY:Balkan Outlaws 1-2 Team NT (Group Stage)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026862@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261204T140000Z
+DTEND:20261204T170000Z
+SUMMARY:PRIVATE 2-1 mouz NXT (Group Stage)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026863@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261204T140000Z
+DTEND:20261204T170000Z
+SUMMARY:INFINITE 2-1 G2 Ares (Group Stage)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026864@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261204T140000Z
+DTEND:20261204T170000Z
+SUMMARY:mellren 0-2 Team NT (Group Stage)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026865@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261204T140000Z
+DTEND:20261204T170000Z
+SUMMARY:Johnny Speeds 2-0 SAW Youngsters (Group Stage)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026866@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261204T180000Z
+DTEND:20261204T210000Z
+SUMMARY:Magic 2-1 INFINITE (Playoffs)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026867@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261204T180000Z
+DTEND:20261204T210000Z
+SUMMARY:PRIVATE 2-0 Acend Club (Playoffs)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026868@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261204T180000Z
+DTEND:20261204T210000Z
+SUMMARY:33 1-2 Johnny Speeds (Playoffs)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029388@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261204T180000Z
+DTEND:20261204T210000Z
+SUMMARY:Team NT 1-2 Inner Circle Academy (Playoffs)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026870@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261205T140000Z
+DTEND:20261205T170000Z
+SUMMARY:Magic vs PRIVATE (Playoffs)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026871@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261205T140000Z
+DTEND:20261205T170000Z
+SUMMARY:Inner Circle Academy vs Johnny Speeds (Playoffs)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026872@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261205T180000Z
+DTEND:20261205T210000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026873@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261205T180000Z
+DTEND:20261205T210000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+END:VCALENDAR

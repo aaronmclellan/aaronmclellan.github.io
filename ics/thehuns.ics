@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Huns (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3023401@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261122T061000Z
+DTEND:20261122T091000Z
+SUMMARY:The Huns 2-0 SemperFi
+DESCRIPTION:European Pro League Asia - Regular Season  1 (Playoffs)\nBest o
+ f 3\nhttps://www.ron.computer/cs.html
+LOCATION:European Pro League Asia - Regular Season  1
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3027087@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261205T140000Z
+DTEND:20261205T170000Z
+SUMMARY:The Huns vs Wept Xyloid Melancholy
+DESCRIPTION:ESL Challenger League Season 52 - Cup #4 Asia (Playoffs)\nBest 
+ of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #4 Asia
+END:VEVENT
+END:VCALENDAR

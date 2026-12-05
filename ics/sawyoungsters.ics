@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SAW Youngsters (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3019754@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261125T120000Z
+DTEND:20261125T150000Z
+SUMMARY:SAW Youngsters 1-2 Noir Verse
+DESCRIPTION:CCT 2026 Europe Series 16 (Play-Ins)\nBest of 3\nhttps://www.ro
+ n.computer/cs.html
+LOCATION:CCT 2026 Europe Series 16
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019757@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261126T090000Z
+DTEND:20261126T120000Z
+SUMMARY:Quintessence 1-2 SAW Youngsters
+DESCRIPTION:CCT 2026 Europe Series 16 (Play-Ins)\nBest of 3\nhttps://www.ro
+ n.computer/cs.html
+LOCATION:CCT 2026 Europe Series 16
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019769@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261129T090000Z
+DTEND:20261129T120000Z
+SUMMARY:Noir Verse 1-2 SAW Youngsters
+DESCRIPTION:CCT 2026 Europe Series 16 (Play-Ins)\nBest of 3\nhttps://www.ro
+ n.computer/cs.html
+LOCATION:CCT 2026 Europe Series 16
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019773@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261130T114000Z
+DTEND:20261130T144000Z
+SUMMARY:MAYBE 2-1 SAW Youngsters
+DESCRIPTION:CCT 2026 Europe Series 16 (Play-Ins)\nBest of 3\nhttps://www.ro
+ n.computer/cs.html
+LOCATION:CCT 2026 Europe Series 16
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3024093@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261203T140000Z
+DTEND:20261203T170000Z
+SUMMARY:Magic 2-0 SAW Youngsters
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026855@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261203T180000Z
+DTEND:20261203T210000Z
+SUMMARY:SAW Youngsters 2-1 WRAITH PCIFIC
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026865@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261204T140000Z
+DTEND:20261204T170000Z
+SUMMARY:Johnny Speeds 2-0 SAW Youngsters
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+END:VCALENDAR

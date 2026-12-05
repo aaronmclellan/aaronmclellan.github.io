@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rooster (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3027147@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261204T100000Z
+DTEND:20261204T130000Z
+SUMMARY:Rooster 2-0 Staqued
+DESCRIPTION:ESL Challenger League Season 52 - Cup #4 Oceania (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #4 Oceania
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3027152@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261206T100000Z
+DTEND:20261206T130000Z
+SUMMARY:Rooster vs Ground Zero
+DESCRIPTION:ESL Challenger League Season 52 - Cup #4 Oceania (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #4 Oceania
+END:VEVENT
+END:VCALENDAR

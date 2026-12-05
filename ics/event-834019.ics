@@ -1,0 +1,1079 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PGL Major Singapore 2026 (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3025768@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261124T040000Z
+DTEND:20261124T053000Z
+SUMMARY:Heroic 0-1 Imperial (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025769@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261124T040000Z
+DTEND:20261124T053000Z
+SUMMARY:9z 0-1 Lynn Vision (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025770@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261124T050000Z
+DTEND:20261124T063000Z
+SUMMARY:Ninjas in Pyjamas 1-0 M80 (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025771@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261124T051000Z
+DTEND:20261124T064000Z
+SUMMARY:100 Thieves 1-0 Chinggis Warriors (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025772@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261124T061000Z
+DTEND:20261124T074000Z
+SUMMARY:Liquid 1-0 BC.Game (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025773@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261124T061500Z
+DTEND:20261124T074500Z
+SUMMARY:Parivision 1-0 DENDELE CS (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025774@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261124T070000Z
+DTEND:20261124T083000Z
+SUMMARY:FaZe Clan 0-1 Wildcard (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025775@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261124T072000Z
+DTEND:20261124T085000Z
+SUMMARY:Eternal Fire 0-1 Flyquest (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026789@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261124T083000Z
+DTEND:20261124T100000Z
+SUMMARY:Ninjas in Pyjamas 1-0 Lynn Vision (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026788@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261124T083000Z
+DTEND:20261124T100000Z
+SUMMARY:Heroic 1-0 Chinggis Warriors (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026795@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261124T093500Z
+DTEND:20261124T110500Z
+SUMMARY:9z 0-1 M80 (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026792@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261124T100000Z
+DTEND:20261124T113000Z
+SUMMARY:100 Thieves 0-1 Imperial (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026790@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261124T110000Z
+DTEND:20261124T123000Z
+SUMMARY:Parivision 0-1 Flyquest (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026794@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261124T110000Z
+DTEND:20261124T123000Z
+SUMMARY:Eternal Fire 1-0 DENDELE CS (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026791@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261124T120000Z
+DTEND:20261124T133000Z
+SUMMARY:Liquid 1-0 Wildcard (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026793@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261124T121500Z
+DTEND:20261124T134500Z
+SUMMARY:FaZe Clan 1-0 BC.Game (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3027708@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261125T060000Z
+DTEND:20261125T073000Z
+SUMMARY:Heroic 0-1 M80 (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3027709@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261125T060000Z
+DTEND:20261125T073000Z
+SUMMARY:Eternal Fire 1-0 100 Thieves (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026799@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261125T070000Z
+DTEND:20261125T083000Z
+SUMMARY:Wildcard 0-1 Lynn Vision (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026798@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261125T071500Z
+DTEND:20261125T084500Z
+SUMMARY:Parivision 1-0 FaZe Clan (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026802@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261125T080000Z
+DTEND:20261125T110000Z
+SUMMARY:9z 2-0 DENDELE CS (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026801@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261125T082000Z
+DTEND:20261125T112000Z
+SUMMARY:Imperial 0-2 Flyquest (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026803@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261125T100500Z
+DTEND:20261125T130500Z
+SUMMARY:BC.Game 1-2 Chinggis Warriors (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026800@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261125T104500Z
+DTEND:20261125T134500Z
+SUMMARY:Ninjas in Pyjamas 2-0 Liquid (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3027890@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261126T060000Z
+DTEND:20261126T090000Z
+SUMMARY:M80 1-2 Eternal Fire (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026807@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261126T060000Z
+DTEND:20261126T090000Z
+SUMMARY:Heroic 2-1 FaZe Clan (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026806@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261126T085500Z
+DTEND:20261126T115500Z
+SUMMARY:Lynn Vision 0-2 Parivision (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026808@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261126T090000Z
+DTEND:20261126T120000Z
+SUMMARY:100 Thieves 2-1 9z (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026805@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261126T112000Z
+DTEND:20261126T142000Z
+SUMMARY:Imperial do not use 0-2 Liquid (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026809@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261126T120500Z
+DTEND:20261126T150500Z
+SUMMARY:Wildcard 2-1 Chinggis Warriors (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026810@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261127T060000Z
+DTEND:20261127T090000Z
+SUMMARY:Lynn Vision 2-0 Heroic (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026812@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261127T083000Z
+DTEND:20261127T113000Z
+SUMMARY:Imperial 2-1 Wildcard (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026811@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261127T120000Z
+DTEND:20261127T150000Z
+SUMMARY:M80 1-2 100 Thieves (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028223@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261128T040000Z
+DTEND:20261128T053000Z
+SUMMARY:FUT 1-0 Flyquest (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028224@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261128T040000Z
+DTEND:20261128T053000Z
+SUMMARY:TheMongolz 1-0 Lynn Vision (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028225@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261128T051000Z
+DTEND:20261128T064000Z
+SUMMARY:Astralis 1-0 Imperial (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028226@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261128T051000Z
+DTEND:20261128T064000Z
+SUMMARY:Nemiga 0-1 Ninjas in Pyjamas (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028227@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261128T061000Z
+DTEND:20261128T074000Z
+SUMMARY:G2 1-0 Liquid (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028228@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261128T061000Z
+DTEND:20261128T074000Z
+SUMMARY:1WIN 1-0 Eternal Fire (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028229@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261128T070000Z
+DTEND:20261128T083000Z
+SUMMARY:Natus Vincere 1-0 Parivision (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028230@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261128T070000Z
+DTEND:20261128T083000Z
+SUMMARY:MIBR 0-1 100 Thieves (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028237@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261128T092000Z
+DTEND:20261128T105000Z
+SUMMARY:G2 1-0 Ninjas in Pyjamas (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028238@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261128T092000Z
+DTEND:20261128T105000Z
+SUMMARY:Nemiga 1-0 Lynn Vision (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028235@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261128T103000Z
+DTEND:20261128T120000Z
+SUMMARY:1WIN 1-0 TheMongolz (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028239@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261128T103000Z
+DTEND:20261128T120000Z
+SUMMARY:Liquid 1-0 Eternal Fire (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028241@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261128T113000Z
+DTEND:20261128T130000Z
+SUMMARY:MIBR 1-0 Imperial (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028240@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261128T113000Z
+DTEND:20261128T130000Z
+SUMMARY:FUT 1-0 100 Thieves (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028236@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261128T123000Z
+DTEND:20261128T140000Z
+SUMMARY:Natus Vincere 0-1 Astralis (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028242@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261128T123000Z
+DTEND:20261128T140000Z
+SUMMARY:Flyquest 1-0 Parivision (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028243@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261129T060000Z
+DTEND:20261129T073000Z
+SUMMARY:100 Thieves 0-1 Nemiga (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028244@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261129T060000Z
+DTEND:20261129T073000Z
+SUMMARY:Ninjas in Pyjamas 1-0 MIBR (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028245@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261129T070000Z
+DTEND:20261129T083000Z
+SUMMARY:TheMongolz 1-0 Flyquest (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028246@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261129T070000Z
+DTEND:20261129T083000Z
+SUMMARY:Natus Vincere 1-0 Liquid (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028247@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261129T080000Z
+DTEND:20261129T110000Z
+SUMMARY:G2 2-0 1WIN (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028248@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261129T080000Z
+DTEND:20261129T110000Z
+SUMMARY:Eternal Fire 2-0 Lynn Vision (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028249@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261129T103000Z
+DTEND:20261129T133000Z
+SUMMARY:FUT 2-0 Astralis (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028250@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261129T103000Z
+DTEND:20261129T133000Z
+SUMMARY:Imperial 1-2 Parivision (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028533@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261130T060000Z
+DTEND:20261130T090000Z
+SUMMARY:1WIN 2-1 Nemiga (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028534@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261130T060000Z
+DTEND:20261130T090000Z
+SUMMARY:Liquid 0-2 MIBR (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028536@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261130T083000Z
+DTEND:20261130T113000Z
+SUMMARY:Astralis 2-1 TheMongolz (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028537@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261130T083000Z
+DTEND:20261130T113000Z
+SUMMARY:Flyquest 2-1 Eternal Fire (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028527@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261130T114500Z
+DTEND:20261130T144500Z
+SUMMARY:100 Thieves 2-0 Parivision (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028526@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261130T121500Z
+DTEND:20261130T151500Z
+SUMMARY:Ninjas in Pyjamas 2-1 Natus Vincere (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028535@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261201T060000Z
+DTEND:20261201T090000Z
+SUMMARY:Nemiga 2-0 MIBR (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028539@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261201T082000Z
+DTEND:20261201T112000Z
+SUMMARY:100 Thieves 2-1 Flyquest (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028538@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261201T112000Z
+DTEND:20261201T142000Z
+SUMMARY:TheMongolz 1-2 Natus Vincere (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028629@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261202T040000Z
+DTEND:20261202T070000Z
+SUMMARY:BB Team 1-2 Nemiga (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028630@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261202T040000Z
+DTEND:20261202T070000Z
+SUMMARY:Falcons 2-1 100 Thieves (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028626@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261202T071500Z
+DTEND:20261202T101500Z
+SUMMARY:MOUZ 0-2 FUT (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028628@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261202T071500Z
+DTEND:20261202T101500Z
+SUMMARY:Spirit 2-0 Astralis (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028632@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261202T092500Z
+DTEND:20261202T122500Z
+SUMMARY:Legacy 0-2 Natus Vincere (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028627@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261202T093000Z
+DTEND:20261202T123000Z
+SUMMARY:Vitality 1-2 G2 (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028633@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261202T113000Z
+DTEND:20261202T143000Z
+SUMMARY:FURIA 2-0 Ninjas in Pyjamas (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028735@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261202T113000Z
+DTEND:20261202T143000Z
+SUMMARY:AURORA 0-2 1WIN (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028707@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261203T040000Z
+DTEND:20261203T070000Z
+SUMMARY:Spirit 2-0 Nemiga (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028708@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261203T040000Z
+DTEND:20261203T070000Z
+SUMMARY:MOUZ 2-1 100 Thieves (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028709@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261203T063000Z
+DTEND:20261203T093000Z
+SUMMARY:BB Team 1-2 Legacy (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028710@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261203T063000Z
+DTEND:20261203T093000Z
+SUMMARY:FUT 2-0 G2 (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028711@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261203T090000Z
+DTEND:20261203T120000Z
+SUMMARY:Falcons 0-2 1WIN (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028712@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261203T090000Z
+DTEND:20261203T120000Z
+SUMMARY:Vitality 2-0 Astralis (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028713@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261203T113000Z
+DTEND:20261203T143000Z
+SUMMARY:FURIA 2-1 Natus Vincere (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028714@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261203T113000Z
+DTEND:20261203T143000Z
+SUMMARY:AURORA 1-2 Ninjas in Pyjamas (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028715@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261204T040000Z
+DTEND:20261204T070000Z
+SUMMARY:MOUZ 2-1 Nemiga (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028716@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261204T040000Z
+DTEND:20261204T070000Z
+SUMMARY:G2 2-1 Legacy (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028717@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261204T063000Z
+DTEND:20261204T093000Z
+SUMMARY:Natus Vincere 1-2 Vitality (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028718@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261204T063000Z
+DTEND:20261204T093000Z
+SUMMARY:Falcons 0-2 Ninjas in Pyjamas (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028719@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261204T090000Z
+DTEND:20261204T120000Z
+SUMMARY:FUT 2-1 Spirit (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028720@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261204T090000Z
+DTEND:20261204T120000Z
+SUMMARY:Astralis 1-2 BB Team (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028721@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261204T113000Z
+DTEND:20261204T143000Z
+SUMMARY:AURORA 2-0 100 Thieves (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028722@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261204T113000Z
+DTEND:20261204T143000Z
+SUMMARY:FURIA 2-0 1WIN (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028723@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261205T060000Z
+DTEND:20261205T090000Z
+SUMMARY:Ninjas in Pyjamas 0-2 Vitality (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028724@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261205T060000Z
+DTEND:20261205T090000Z
+SUMMARY:Nemiga 0-2 Legacy (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028725@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261205T083000Z
+DTEND:20261205T113000Z
+SUMMARY:1WIN 2-1 MOUZ (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028726@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261205T083000Z
+DTEND:20261205T113000Z
+SUMMARY:Natus Vincere 2-0 BB Team (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028727@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261205T110000Z
+DTEND:20261205T140000Z
+SUMMARY:AURORA vs Falcons (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028728@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261205T110000Z
+DTEND:20261205T140000Z
+SUMMARY:G2 2-0 Spirit (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028729@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261206T060000Z
+DTEND:20261206T090000Z
+SUMMARY:TBD vs TBD (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028730@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261206T083000Z
+DTEND:20261206T113000Z
+SUMMARY:TBD vs TBD (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028731@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261206T110000Z
+DTEND:20261206T140000Z
+SUMMARY:TBD vs TBD (Swiss Stage)
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029507@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261210T090000Z
+DTEND:20261210T120000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:PGL Major Singapore 2026 (Playoffs)\nBest of 3\nhttps://www.ron
+ .computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029508@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261210T120000Z
+DTEND:20261210T150000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:PGL Major Singapore 2026 (Playoffs)\nBest of 3\nhttps://www.ron
+ .computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029518@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261211T090000Z
+DTEND:20261211T120000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:PGL Major Singapore 2026 (Playoffs)\nBest of 3\nhttps://www.ron
+ .computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029509@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261211T120000Z
+DTEND:20261211T150000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:PGL Major Singapore 2026 (Playoffs)\nBest of 3\nhttps://www.ron
+ .computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029510@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261212T090000Z
+DTEND:20261212T120000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:PGL Major Singapore 2026 (Playoffs)\nBest of 3\nhttps://www.ron
+ .computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029511@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261212T120000Z
+DTEND:20261212T150000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:PGL Major Singapore 2026 (Playoffs)\nBest of 3\nhttps://www.ron
+ .computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029520@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261213T063000Z
+DTEND:20261213T093000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:PGL Major Singapore 2026 (Playoffs)\nBest of 3\nhttps://www.ron
+ .computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029521@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261213T100000Z
+DTEND:20261213T150000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:PGL Major Singapore 2026 (Playoffs)\nBest of 5\nhttps://www.ron
+ .computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+END:VCALENDAR

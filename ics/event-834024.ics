@@ -1,0 +1,329 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:United21 Season 60 (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3025763@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261211T090000Z
+DTEND:20261211T120000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:United21 Season 60 (Group Stage)\nBest of 3\nhttps://www.ron.co
+ mputer/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025764@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261211T113000Z
+DTEND:20261211T143000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:United21 Season 60 (Group Stage)\nBest of 3\nhttps://www.ron.co
+ mputer/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029003@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261212T090000Z
+DTEND:20261212T120000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:United21 Season 60 (Group Stage)\nBest of 3\nhttps://www.ron.co
+ mputer/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029004@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261212T113000Z
+DTEND:20261212T143000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:United21 Season 60 (Group Stage)\nBest of 3\nhttps://www.ron.co
+ mputer/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029005@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261213T090000Z
+DTEND:20261213T120000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:United21 Season 60 (Group Stage)\nBest of 3\nhttps://www.ron.co
+ mputer/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029006@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261213T113000Z
+DTEND:20261213T143000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:United21 Season 60 (Group Stage)\nBest of 3\nhttps://www.ron.co
+ mputer/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029007@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261214T090000Z
+DTEND:20261214T120000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:United21 Season 60 (Group Stage)\nBest of 3\nhttps://www.ron.co
+ mputer/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029008@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261214T113000Z
+DTEND:20261214T143000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:United21 Season 60 (Group Stage)\nBest of 3\nhttps://www.ron.co
+ mputer/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029009@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261215T090000Z
+DTEND:20261215T120000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:United21 Season 60 (Group Stage)\nBest of 3\nhttps://www.ron.co
+ mputer/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029010@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261215T113000Z
+DTEND:20261215T143000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:United21 Season 60 (Group Stage)\nBest of 3\nhttps://www.ron.co
+ mputer/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029011@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261216T090000Z
+DTEND:20261216T120000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:United21 Season 60 (Group Stage)\nBest of 3\nhttps://www.ron.co
+ mputer/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029012@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261216T113000Z
+DTEND:20261216T143000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:United21 Season 60 (Group Stage)\nBest of 3\nhttps://www.ron.co
+ mputer/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029013@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261217T090000Z
+DTEND:20261217T120000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:United21 Season 60 (Group Stage)\nBest of 3\nhttps://www.ron.co
+ mputer/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029014@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261217T113000Z
+DTEND:20261217T143000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:United21 Season 60 (Group Stage)\nBest of 3\nhttps://www.ron.co
+ mputer/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029015@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261218T090000Z
+DTEND:20261218T120000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:United21 Season 60 (Group Stage)\nBest of 3\nhttps://www.ron.co
+ mputer/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029016@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261218T113000Z
+DTEND:20261218T143000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:United21 Season 60 (Group Stage)\nBest of 3\nhttps://www.ron.co
+ mputer/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029017@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261219T090000Z
+DTEND:20261219T120000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:United21 Season 60 (Group Stage)\nBest of 3\nhttps://www.ron.co
+ mputer/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029018@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261219T113000Z
+DTEND:20261219T143000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:United21 Season 60 (Group Stage)\nBest of 3\nhttps://www.ron.co
+ mputer/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029019@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261220T090000Z
+DTEND:20261220T120000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:United21 Season 60 (Group Stage)\nBest of 3\nhttps://www.ron.co
+ mputer/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029020@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261220T113000Z
+DTEND:20261220T143000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:United21 Season 60 (Group Stage)\nBest of 3\nhttps://www.ron.co
+ mputer/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029021@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261221T090000Z
+DTEND:20261221T120000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:United21 Season 60 (Playoffs)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029022@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261221T113000Z
+DTEND:20261221T143000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:United21 Season 60 (Playoffs)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029023@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261222T090000Z
+DTEND:20261222T120000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:United21 Season 60 (Playoffs)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029024@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261222T113000Z
+DTEND:20261222T143000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:United21 Season 60 (Playoffs)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029025@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261223T090000Z
+DTEND:20261223T120000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:United21 Season 60 (Playoffs)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029026@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261223T113000Z
+DTEND:20261223T143000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:United21 Season 60 (Playoffs)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029027@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261224T090000Z
+DTEND:20261224T120000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:United21 Season 60 (Playoffs)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029028@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261224T113000Z
+DTEND:20261224T143000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:United21 Season 60 (Playoffs)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029029@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261225T090000Z
+DTEND:20261225T120000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:United21 Season 60 (Playoffs)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029030@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261225T113000Z
+DTEND:20261225T143000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:United21 Season 60 (Playoffs)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029031@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261226T090000Z
+DTEND:20261226T120000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:United21 Season 60 (Playoffs)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029032@aaronmclellan.github.io
+DTSTAMP:20261205T135420Z
+DTSTART:20261226T113000Z
+DTEND:20261226T143000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:United21 Season 60 (Playoffs)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:United21 Season 60
+END:VEVENT
+END:VCALENDAR
