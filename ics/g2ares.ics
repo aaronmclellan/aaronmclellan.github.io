@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:G2 Ares (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3019698@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261123T121500Z
+DTEND:20261123T151500Z
+SUMMARY:MAYBE 2-1 G2 Ares
+DESCRIPTION:CCT 2026 Europe Series 15 (Play-Ins)\nBest of 3\nhttps://www.ro
+ n.computer/cs.html
+LOCATION:CCT 2026 Europe Series 15
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026850@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261203T140000Z
+DTEND:20261203T170000Z
+SUMMARY:G2 Ares 0-2 33
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026857@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261203T180000Z
+DTEND:20261203T210000Z
+SUMMARY:VELQOR 1-2 G2 Ares
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026863@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261204T140000Z
+DTEND:20261204T170000Z
+SUMMARY:INFINITE 2-1 G2 Ares
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025638@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261208T090000Z
+DTEND:20261208T120000Z
+SUMMARY:G2 Ares vs Team Spirit Academy Green
+DESCRIPTION:European Pro League Series 11 (Group Stage)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LAG (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3028666@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261203T021500Z
+DTEND:20261203T051500Z
+SUMMARY:Detonate 2-0 LAG
+DESCRIPTION:Crossfire Season 7 (Playoffs)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:Crossfire Season 7
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3027103@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261204T020000Z
+DTEND:20261204T050000Z
+SUMMARY:LAG 2-1 NuTorious
+DESCRIPTION:ESL Challenger League Season 52 - Cup #4 North America (Playoff
+ s)\nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #4 North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3027109@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261205T020000Z
+DTEND:20261205T050000Z
+SUMMARY:LAG 2-0 regain
+DESCRIPTION:ESL Challenger League Season 52 - Cup #4 North America (Playoff
+ s)\nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #4 North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3027120@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261207T020000Z
+DTEND:20261207T050000Z
+SUMMARY:LAG vs Without a Roof
+DESCRIPTION:ESL Challenger League Season 52 - Cup #4 North America (Playoff
+ s)\nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #4 North America
+END:VEVENT
+END:VCALENDAR

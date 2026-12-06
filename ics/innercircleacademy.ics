@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Inner Circle Academy (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3025902@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261124T113000Z
+DTEND:20261124T143000Z
+SUMMARY:Inner Circle Academy 2-0 Passion Academy
+DESCRIPTION:United21 Season 59 (Group Stage)\nBest of 3\nhttps://www.ron.co
+ mputer/cs.html
+LOCATION:United21 Season 59
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025909@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261128T090000Z
+DTEND:20261128T120000Z
+SUMMARY:Inner Circle Academy 2-0 ThechampionGG
+DESCRIPTION:United21 Season 59 (Group Stage)\nBest of 3\nhttps://www.ron.co
+ mputer/cs.html
+LOCATION:United21 Season 59
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025920@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261203T114000Z
+DTEND:20261203T144000Z
+SUMMARY:Inner Circle Academy 1-2 EAC
+DESCRIPTION:United21 Season 59 (Playoffs)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:United21 Season 59
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026848@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261203T140000Z
+DTEND:20261203T170000Z
+SUMMARY:Lavked 0-2 Inner Circle Academy
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026853@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261203T180000Z
+DTEND:20261203T210000Z
+SUMMARY:PRIVATE 0-2 Inner Circle Academy
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029388@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261204T180000Z
+DTEND:20261204T210000Z
+SUMMARY:Team NT 1-2 Inner Circle Academy
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025923@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261205T090000Z
+DTEND:20261205T120000Z
+SUMMARY:Toobisie 2-0 Inner Circle Academy
+DESCRIPTION:United21 Season 59 (Playoffs)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:United21 Season 59
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026871@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261205T140000Z
+DTEND:20261205T170000Z
+SUMMARY:Inner Circle Academy 2-0 Johnny Speeds
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026873@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261205T180000Z
+DTEND:20261205T210000Z
+SUMMARY:Magic 2-0 Inner Circle Academy
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Turma do Pagode (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3027046@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261203T222000Z
+DTEND:20261204T012000Z
+SUMMARY:Turma do Pagode 2-1 low cortisol
+DESCRIPTION:ESL Challenger League Season 52 - Cup #4 South America (Playoff
+ s)\nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #4 South America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3027049@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261204T220000Z
+DTEND:20261205T010000Z
+SUMMARY:Turma do Pagode 2-1 Bestia
+DESCRIPTION:ESL Challenger League Season 52 - Cup #4 South America (Playoff
+ s)\nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #4 South America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3027061@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261206T220000Z
+DTEND:20261207T010000Z
+SUMMARY:paiN vs Turma do Pagode
+DESCRIPTION:ESL Challenger League Season 52 - Cup #4 South America (Playoff
+ s)\nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #4 South America
+END:VEVENT
+END:VCALENDAR

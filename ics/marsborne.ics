@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Marsborne (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3028115@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261130T013000Z
+DTEND:20261130T043000Z
+SUMMARY:Marsborne 2-0 NuTorious
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028597@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261202T010000Z
+DTEND:20261202T040000Z
+SUMMARY:Without a Roof 0-2 Marsborne
+DESCRIPTION:Crossfire Season 7 (Playoffs)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:Crossfire Season 7
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028765@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261203T020000Z
+DTEND:20261203T050000Z
+SUMMARY:Marsborne 2-0 Empire
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3027102@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261204T020000Z
+DTEND:20261204T050000Z
+SUMMARY:FarmVille 0-2 Marsborne
+DESCRIPTION:ESL Challenger League Season 52 - Cup #4 North America (Playoff
+ s)\nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #4 North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3027108@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261205T020000Z
+DTEND:20261205T050000Z
+SUMMARY:Overtake Sector 2-1 Marsborne
+DESCRIPTION:ESL Challenger League Season 52 - Cup #4 North America (Playoff
+ s)\nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #4 North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3027117@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261206T020000Z
+DTEND:20261206T050000Z
+SUMMARY:KODEX 0-2 Marsborne
+DESCRIPTION:ESL Challenger League Season 52 - Cup #4 North America (Playoff
+ s)\nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #4 North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029566@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261206T230000Z
+DTEND:20261207T020000Z
+SUMMARY:regain vs Marsborne
+DESCRIPTION:Crossfire Season 7 (Playoffs)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:Crossfire Season 7
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3027122@aaronmclellan.github.io
+DTSTAMP:20261206T162421Z
+DTSTART:20261207T020000Z
+DTEND:20261207T050000Z
+SUMMARY:Marsborne vs Detonate
+DESCRIPTION:ESL Challenger League Season 52 - Cup #4 North America (Playoff
+ s)\nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #4 North America
+END:VEVENT
+END:VCALENDAR
