@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Virtus.pro (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3024098@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261207T140000Z
+DTEND:20261207T170000Z
+SUMMARY:Virtus.Pro 2-0 Johnny Speeds
+DESCRIPTION:ESL Challenger League Season 52 - Cup #14 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #14 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026825@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261207T180000Z
+DTEND:20261207T210000Z
+SUMMARY:Virtus.Pro 2-0 INFINITE
+DESCRIPTION:ESL Challenger League Season 52 - Cup #14 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #14 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026838@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261208T180000Z
+DTEND:20261208T210000Z
+SUMMARY:Virtus.Pro 0-2 WhiteBIT Team Academy
+DESCRIPTION:ESL Challenger League Season 52 - Cup #14 Europe (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #14 Europe
+END:VEVENT
+END:VCALENDAR

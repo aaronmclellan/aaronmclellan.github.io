@@ -1,0 +1,109 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Crossfire Season 7 (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3028097@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261201T010000Z
+DTEND:20261201T040000Z
+SUMMARY:FarmVille 1-2 Elusive (Playoffs)
+DESCRIPTION:Crossfire Season 7 (Playoffs)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:Crossfire Season 7
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028597@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261202T010000Z
+DTEND:20261202T040000Z
+SUMMARY:Without a Roof 0-2 Marsborne (Playoffs)
+DESCRIPTION:Crossfire Season 7 (Playoffs)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:Crossfire Season 7
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028933@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261203T010000Z
+DTEND:20261203T040000Z
+SUMMARY:Overtake Sector 1-2 Elusive (Playoffs)
+DESCRIPTION:Crossfire Season 7 (Playoffs)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:Crossfire Season 7
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028666@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261203T021500Z
+DTEND:20261203T051500Z
+SUMMARY:Detonate 2-0 LAG (Playoffs)
+DESCRIPTION:Crossfire Season 7 (Playoffs)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:Crossfire Season 7
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029456@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261205T230500Z
+DTEND:20261206T020500Z
+SUMMARY:Without a Roof 1-2 Detonate (Playoffs)
+DESCRIPTION:Crossfire Season 7 (Playoffs)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:Crossfire Season 7
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029038@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261206T020000Z
+DTEND:20261206T050000Z
+SUMMARY:Swole Patrol 2-0 Elusive (Playoffs)
+DESCRIPTION:Crossfire Season 7 (Playoffs)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:Crossfire Season 7
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029566@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261206T230000Z
+DTEND:20261207T020000Z
+SUMMARY:regain 2-1 Marsborne (Playoffs)
+DESCRIPTION:Crossfire Season 7 (Playoffs)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:Crossfire Season 7
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029457@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261208T020000Z
+DTEND:20261208T050000Z
+SUMMARY:Detonate 2-1 Swole Patrol (Playoffs)
+DESCRIPTION:Crossfire Season 7 (Playoffs)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:Crossfire Season 7
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030112@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261210T230000Z
+DTEND:20261211T020000Z
+SUMMARY:Marsborne 2-1 Detonate (Playoffs)
+DESCRIPTION:Crossfire Season 7 (Playoffs)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:Crossfire Season 7
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031020@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261214T010000Z
+DTEND:20261214T060000Z
+SUMMARY:regain vs Marsborne (Playoffs)
+DESCRIPTION:Crossfire Season 7 (Playoffs)\nBest of 5\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:Crossfire Season 7
+END:VEVENT
+END:VCALENDAR

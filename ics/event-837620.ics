@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:United21 Christmas Cup Season 2 (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3030685@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261229T090000Z
+DTEND:20261229T120000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:United21 Christmas Cup Season 2 (Playoffs)\nBest of 3\nhttps://
+ www.ron.computer/cs.html
+LOCATION:United21 Christmas Cup Season 2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030686@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261229T113000Z
+DTEND:20261229T143000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:United21 Christmas Cup Season 2 (Playoffs)\nBest of 3\nhttps://
+ www.ron.computer/cs.html
+LOCATION:United21 Christmas Cup Season 2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030687@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261229T140000Z
+DTEND:20261229T170000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:United21 Christmas Cup Season 2 (Playoffs)\nBest of 3\nhttps://
+ www.ron.computer/cs.html
+LOCATION:United21 Christmas Cup Season 2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030688@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261229T163000Z
+DTEND:20261229T193000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:United21 Christmas Cup Season 2 (Playoffs)\nBest of 3\nhttps://
+ www.ron.computer/cs.html
+LOCATION:United21 Christmas Cup Season 2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030689@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261230T090000Z
+DTEND:20261230T120000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:United21 Christmas Cup Season 2 (Playoffs)\nBest of 3\nhttps://
+ www.ron.computer/cs.html
+LOCATION:United21 Christmas Cup Season 2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030690@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261230T113000Z
+DTEND:20261230T143000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:United21 Christmas Cup Season 2 (Playoffs)\nBest of 3\nhttps://
+ www.ron.computer/cs.html
+LOCATION:United21 Christmas Cup Season 2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030691@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261230T140000Z
+DTEND:20261230T170000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:United21 Christmas Cup Season 2 (Playoffs)\nBest of 3\nhttps://
+ www.ron.computer/cs.html
+LOCATION:United21 Christmas Cup Season 2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030692@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261230T163000Z
+DTEND:20261230T193000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:United21 Christmas Cup Season 2 (Playoffs)\nBest of 3\nhttps://
+ www.ron.computer/cs.html
+LOCATION:United21 Christmas Cup Season 2
+END:VEVENT
+END:VCALENDAR

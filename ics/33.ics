@@ -1,0 +1,119 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:33 (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3026850@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261203T140000Z
+DTEND:20261203T170000Z
+SUMMARY:G2 Ares 0-2 33
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026859@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261203T180000Z
+DTEND:20261203T210000Z
+SUMMARY:33 2-1 INFINITE
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019739@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261204T120000Z
+DTEND:20261204T150000Z
+SUMMARY:33 2-0 ex-Zero Tenacity
+DESCRIPTION:CCT 2026 Europe Series 15 (Playoffs)\nBest of 3\nhttps://www.ro
+ n.computer/cs.html
+LOCATION:CCT 2026 Europe Series 15
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026868@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261204T180000Z
+DTEND:20261204T210000Z
+SUMMARY:33 1-2 Johnny Speeds
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019748@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261206T163000Z
+DTEND:20261206T193000Z
+SUMMARY:Nuclear Tigeres 2-0 33
+DESCRIPTION:CCT 2026 Europe Series 15 (Playoffs)\nBest of 3\nhttps://www.ro
+ n.computer/cs.html
+LOCATION:CCT 2026 Europe Series 15
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026823@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261207T140000Z
+DTEND:20261207T170000Z
+SUMMARY:PRIVATE 2-0 33
+DESCRIPTION:ESL Challenger League Season 52 - Cup #14 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #14 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026832@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261207T180000Z
+DTEND:20261207T210000Z
+SUMMARY:33 2-1 Team NT
+DESCRIPTION:ESL Challenger League Season 52 - Cup #14 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #14 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026837@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261208T140000Z
+DTEND:20261208T170000Z
+SUMMARY:PRIVATE 0-2 33
+DESCRIPTION:ESL Challenger League Season 52 - Cup #14 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #14 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026841@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261208T180000Z
+DTEND:20261208T210000Z
+SUMMARY:33 2-1 Movistar KOI
+DESCRIPTION:ESL Challenger League Season 52 - Cup #14 Europe (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #14 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026843@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261209T140000Z
+DTEND:20261209T170000Z
+SUMMARY:Magic 2-1 33
+DESCRIPTION:ESL Challenger League Season 52 - Cup #14 Europe (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #14 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026844@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261209T180000Z
+DTEND:20261209T210000Z
+SUMMARY:WhiteBIT Team Academy 2-1 33
+DESCRIPTION:ESL Challenger League Season 52 - Cup #14 Europe (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #14 Europe
+END:VEVENT
+END:VCALENDAR

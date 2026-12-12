@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Prestige (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3025639@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261208T120000Z
+DTEND:20261208T150000Z
+SUMMARY:Navi Junior 1-2 Prestige
+DESCRIPTION:European Pro League Series 11 (Group Stage)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025647@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261212T113000Z
+DTEND:20261212T143000Z
+SUMMARY:G2 Ares 2-0 Prestige
+DESCRIPTION:European Pro League Series 11 (Group Stage)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025649@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261213T113000Z
+DTEND:20261213T143000Z
+SUMMARY:Prestige vs Navi Junior
+DESCRIPTION:European Pro League Series 11 (Group Stage)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WBT Academy (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3025759@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T090000Z
+DTEND:20261216T103000Z
+SUMMARY:NEXT vs WBT Academy
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025760@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T101500Z
+DTEND:20261216T114500Z
+SUMMARY:WBT Academy vs Zotix
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030985@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T113000Z
+DTEND:20261216T130000Z
+SUMMARY:WBT Academy vs Astral Authority
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030988@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T124500Z
+DTEND:20261216T141500Z
+SUMMARY:REVENIX vs WBT Academy
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030991@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T140000Z
+DTEND:20261216T153000Z
+SUMMARY:Lazer Cats vs WBT Academy
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+END:VCALENDAR

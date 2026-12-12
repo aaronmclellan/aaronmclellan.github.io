@@ -1,0 +1,149 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:INFINITE (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3026849@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261203T140000Z
+DTEND:20261203T170000Z
+SUMMARY:INFINITE 2-0 VELQOR
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026859@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261203T180000Z
+DTEND:20261203T210000Z
+SUMMARY:33 2-1 INFINITE
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026863@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261204T140000Z
+DTEND:20261204T170000Z
+SUMMARY:INFINITE 2-1 G2 Ares
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026866@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261204T180000Z
+DTEND:20261204T210000Z
+SUMMARY:Magic 2-1 INFINITE
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019745@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261205T182500Z
+DTEND:20261205T212500Z
+SUMMARY:INFINITE 2-1 Noir Verse
+DESCRIPTION:CCT 2026 Europe Series 15 (Playoffs)\nBest of 3\nhttps://www.ro
+ n.computer/cs.html
+LOCATION:CCT 2026 Europe Series 15
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019749@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261206T185000Z
+DTEND:20261206T215000Z
+SUMMARY:INFINITE 1-2 UNiTY
+DESCRIPTION:CCT 2026 Europe Series 15 (Playoffs)\nBest of 3\nhttps://www.ro
+ n.computer/cs.html
+LOCATION:CCT 2026 Europe Series 15
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026818@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261207T140000Z
+DTEND:20261207T170000Z
+SUMMARY:Acend 1-2 INFINITE
+DESCRIPTION:ESL Challenger League Season 52 - Cup #14 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #14 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026825@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261207T180000Z
+DTEND:20261207T210000Z
+SUMMARY:Virtus.Pro 2-0 INFINITE
+DESCRIPTION:ESL Challenger League Season 52 - Cup #14 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #14 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026834@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261208T140000Z
+DTEND:20261208T170000Z
+SUMMARY:INFINITE 2-1 Acend Club
+DESCRIPTION:ESL Challenger League Season 52 - Cup #14 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #14 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026840@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261208T181000Z
+DTEND:20261208T211000Z
+SUMMARY:Magic 2-0 INFINITE
+DESCRIPTION:ESL Challenger League Season 52 - Cup #14 Europe (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #14 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019816@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261211T153000Z
+DTEND:20261211T183000Z
+SUMMARY:INFINITE 2-0 ex-Zero Tenacity
+DESCRIPTION:CCT 2026 Europe Series 16 (Playoffs)\nBest of 3\nhttps://www.ro
+ n.computer/cs.html
+LOCATION:CCT 2026 Europe Series 16
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019821@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261212T180000Z
+DTEND:20261212T210000Z
+SUMMARY:Metizport vs INFINITE
+DESCRIPTION:CCT 2026 Europe Series 16 (Playoffs)\nBest of 3\nhttps://www.ro
+ n.computer/cs.html
+LOCATION:CCT 2026 Europe Series 16
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030894@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261215T151500Z
+DTEND:20261215T164500Z
+SUMMARY:Monte vs INFINITE
+DESCRIPTION:DraculaN Season 8 (Group Stage)\nBest of 1\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030896@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261215T184500Z
+DTEND:20261215T201500Z
+SUMMARY:Luminosity vs INFINITE
+DESCRIPTION:DraculaN Season 8 (Group Stage)\nBest of 1\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+END:VCALENDAR

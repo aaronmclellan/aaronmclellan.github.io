@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LAG (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3028666@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261203T021500Z
+DTEND:20261203T051500Z
+SUMMARY:Detonate 2-0 LAG
+DESCRIPTION:Crossfire Season 7 (Playoffs)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:Crossfire Season 7
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3027103@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261204T020000Z
+DTEND:20261204T050000Z
+SUMMARY:LAG 2-1 NuTorious
+DESCRIPTION:ESL Challenger League Season 52 - Cup #4 North America (Playoff
+ s)\nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #4 North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3027109@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261205T020000Z
+DTEND:20261205T050000Z
+SUMMARY:LAG 2-0 regain
+DESCRIPTION:ESL Challenger League Season 52 - Cup #4 North America (Playoff
+ s)\nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #4 North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3027120@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261207T020000Z
+DTEND:20261207T050000Z
+SUMMARY:LAG 2-1 Without a Roof
+DESCRIPTION:ESL Challenger League Season 52 - Cup #4 North America (Playoff
+ s)\nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #4 North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3027125@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261209T020000Z
+DTEND:20261209T050000Z
+SUMMARY:Voca 1-2 LAG
+DESCRIPTION:ESL Challenger League Season 52 - Cup #4 North America (Playoff
+ s)\nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #4 North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030158@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261211T021000Z
+DTEND:20261211T051000Z
+SUMMARY:LAG 1-2 Voca
+DESCRIPTION:ESL Challenger League Season 52 - Cup #4 North America (Playoff
+ s)\nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #4 North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030680@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261212T020000Z
+DTEND:20261212T050000Z
+SUMMARY:LAG 2-0 Villainous
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031258@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261213T020000Z
+DTEND:20261213T050000Z
+SUMMARY:LAG vs Hairy Scary Bandits
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+END:VCALENDAR

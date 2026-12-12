@@ -1,0 +1,249 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ESEA Advanced Season 59 - North America (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3028108@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261129T020000Z
+DTEND:20261129T050000Z
+SUMMARY:Brahmas 2-0 House Platypus ESC (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028109@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261129T020000Z
+DTEND:20261129T050000Z
+SUMMARY:Empire 2-0 New Legends (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028110@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261129T020000Z
+DTEND:20261129T050000Z
+SUMMARY:Villainous 1-2 EXODIA (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028111@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261129T020000Z
+DTEND:20261129T050000Z
+SUMMARY:North Forge 2-0 Wanted Goons (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028114@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261130T010000Z
+DTEND:20261130T040000Z
+SUMMARY:CLUB 333 1-2 Holy Squid Empire (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028115@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261130T013000Z
+DTEND:20261130T043000Z
+SUMMARY:Marsborne 2-0 NuTorious (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028112@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261130T020000Z
+DTEND:20261130T050000Z
+SUMMARY:Overtake Sector 2-0 Hairy Scary Bandits (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028113@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261130T023000Z
+DTEND:20261130T053000Z
+SUMMARY:Sup 1-2 FlyQuest RED (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028584@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261201T020000Z
+DTEND:20261201T050000Z
+SUMMARY:Brahmas 0-2 Hairy Scary Bandits (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028585@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261201T020000Z
+DTEND:20261201T050000Z
+SUMMARY:Villainous 2-0 FlyQuest RED (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028586@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261201T020000Z
+DTEND:20261201T050000Z
+SUMMARY:Olympus 0-2 EXODIA (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028587@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261201T020000Z
+DTEND:20261201T050000Z
+SUMMARY:Feistein 2-0 Pug Palace (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028654@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261202T013000Z
+DTEND:20261202T043000Z
+SUMMARY:NuTorious 2-0 Holy Squid Empire (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028653@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261202T020000Z
+DTEND:20261202T050000Z
+SUMMARY:Skyline 2-1 Elusive (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028764@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261203T020000Z
+DTEND:20261203T050000Z
+SUMMARY:Hairy Scary Bandits 2-1 Diggers (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028765@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261203T020000Z
+DTEND:20261203T050000Z
+SUMMARY:Marsborne 2-0 Empire (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028766@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261203T020000Z
+DTEND:20261203T050000Z
+SUMMARY:North Forge 1-2 Villainous (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028767@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261203T023000Z
+DTEND:20261203T053000Z
+SUMMARY:Feistein 1-2 New Legends (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030680@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261212T020000Z
+DTEND:20261212T050000Z
+SUMMARY:LAG 2-0 Villainous (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030681@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261212T020000Z
+DTEND:20261212T050000Z
+SUMMARY:Olympus 2-1 New Legends (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030683@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261212T020000Z
+DTEND:20261212T050000Z
+SUMMARY:Overtake Sector 2-0 NuTorious (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030682@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261212T024000Z
+DTEND:20261212T054000Z
+SUMMARY:Almost Nuts 0-2 Hairy Scary Bandits (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031258@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261213T020000Z
+DTEND:20261213T050000Z
+SUMMARY:LAG vs Hairy Scary Bandits (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031259@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261213T020000Z
+DTEND:20261213T050000Z
+SUMMARY:Olympus vs Overtake Sector (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - North America (Playoffs)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - North America
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,109 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NT (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3026860@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261203T180000Z
+DTEND:20261203T210000Z
+SUMMARY:Balkan Outlaws 1-2 Team NT
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019790@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261204T120000Z
+DTEND:20261204T150000Z
+SUMMARY:Team NT 2-0 MAYBE
+DESCRIPTION:CCT 2026 Europe Series 16 (Group Stage)\nBest of 3\nhttps://www
+ .ron.computer/cs.html
+LOCATION:CCT 2026 Europe Series 16
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026864@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261204T140000Z
+DTEND:20261204T170000Z
+SUMMARY:mellren 0-2 Team NT
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029388@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261204T180000Z
+DTEND:20261204T210000Z
+SUMMARY:Team NT 1-2 Inner Circle Academy
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019797@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261206T090000Z
+DTEND:20261206T120000Z
+SUMMARY:Team NT 2-0 Lunacy
+DESCRIPTION:CCT 2026 Europe Series 16 (Group Stage)\nBest of 3\nhttps://www
+ .ron.computer/cs.html
+LOCATION:CCT 2026 Europe Series 16
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026824@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261207T140000Z
+DTEND:20261207T170000Z
+SUMMARY:Team NT 0-2 Betclic Apogee
+DESCRIPTION:ESL Challenger League Season 52 - Cup #14 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #14 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026832@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261207T180000Z
+DTEND:20261207T210000Z
+SUMMARY:33 2-1 Team NT
+DESCRIPTION:ESL Challenger League Season 52 - Cup #14 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #14 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019804@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261208T120000Z
+DTEND:20261208T150000Z
+SUMMARY:Team NT 2-0 Leo
+DESCRIPTION:CCT 2026 Europe Series 16 (Group Stage)\nBest of 3\nhttps://www
+ .ron.computer/cs.html
+LOCATION:CCT 2026 Europe Series 16
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019810@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261210T093000Z
+DTEND:20261210T123000Z
+SUMMARY:Acend 2-1 Team NT
+DESCRIPTION:CCT 2026 Europe Series 16 (Playoffs)\nBest of 3\nhttps://www.ro
+ n.computer/cs.html
+LOCATION:CCT 2026 Europe Series 16
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025653@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261215T113000Z
+DTEND:20261215T143000Z
+SUMMARY:Team NT vs TBD
+DESCRIPTION:European Pro League Series 11 (Playoffs)\nBest of 3\nhttps://ww
+ w.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+END:VCALENDAR

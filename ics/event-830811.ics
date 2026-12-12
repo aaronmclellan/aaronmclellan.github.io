@@ -1,0 +1,189 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ESEA Advanced Season 59 - Europe (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3028104@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261129T180000Z
+DTEND:20261129T210000Z
+SUMMARY:Zotix 2-0 eSuba (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - Europe (Playoffs)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028294@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261130T171000Z
+DTEND:20261130T201000Z
+SUMMARY:99firepower 1utility 0-2 PARTIZAN (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - Europe (Playoffs)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028295@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261130T171000Z
+DTEND:20261130T201000Z
+SUMMARY:B8 Academy 2-1 Hermine (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - Europe (Playoffs)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028296@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261130T173000Z
+DTEND:20261130T203000Z
+SUMMARY:ROUNDS 1-2 Fortress (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - Europe (Playoffs)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028297@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261130T181500Z
+DTEND:20261130T211500Z
+SUMMARY:Zotix 2-0 Jumbo (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - Europe (Playoffs)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028657@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261202T173000Z
+DTEND:20261202T203000Z
+SUMMARY:Vitality Academy 2-0 Fortress (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - Europe (Playoffs)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028768@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261202T190000Z
+DTEND:20261202T220000Z
+SUMMARY:SINQU 1-2 Al Ahli (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - Europe (Playoffs)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028769@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261202T190000Z
+DTEND:20261202T220000Z
+SUMMARY:B8 Academy 2-0 eSuba (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - Europe (Playoffs)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028770@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261202T190000Z
+DTEND:20261202T220000Z
+SUMMARY:Zotix 0-2 BANGARANGA (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - Europe (Playoffs)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029272@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261206T163000Z
+DTEND:20261206T193000Z
+SUMMARY:Fire Flux 2-0 TSA Green (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - Europe (Playoffs)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029276@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261207T160000Z
+DTEND:20261207T190000Z
+SUMMARY:Vitality Academy 1-2 Jumbo (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - Europe (Playoffs)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029679@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261208T191500Z
+DTEND:20261208T221500Z
+SUMMARY:B8 Academy 2-1 Oldboys (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - Europe (Playoffs)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030134@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261209T171500Z
+DTEND:20261209T201500Z
+SUMMARY:Oldboys 2-0 Al Ahli (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - Europe (Playoffs)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030135@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261211T150000Z
+DTEND:20261211T180000Z
+SUMMARY:Fire Flux 0-2 Jumbo (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - Europe (Playoffs)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030700@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261211T160000Z
+DTEND:20261211T190000Z
+SUMMARY:B8 Academy 0-2 OLDBOYS PL (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - Europe (Playoffs)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031260@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261212T190000Z
+DTEND:20261212T220000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - Europe (Playoffs)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031261@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261213T190000Z
+DTEND:20261213T220000Z
+SUMMARY:OLDBOYS PL vs Zotix (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - Europe (Playoffs)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031262@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261213T190000Z
+DTEND:20261213T220000Z
+SUMMARY:TTG Esports vs Jumbo (Playoffs)
+DESCRIPTION:ESEA Advanced Season 59 - Europe (Playoffs)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 59 - Europe
+END:VEVENT
+END:VCALENDAR

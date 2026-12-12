@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Balkan Outlaws (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3026851@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261203T140000Z
+DTEND:20261203T170000Z
+SUMMARY:Acend Club 2-0 Balkan Outlaws
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026860@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261203T180000Z
+DTEND:20261203T210000Z
+SUMMARY:Balkan Outlaws 1-2 Team NT
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030901@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T153000Z
+DTEND:20261216T183000Z
+SUMMARY:Envy vs Balkan Outlaws
+DESCRIPTION:DraculaN Season 8 (Group Stage)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+END:VCALENDAR

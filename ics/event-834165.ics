@@ -1,0 +1,469 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DraculaN Season 8 (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3030891@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261215T100000Z
+DTEND:20261215T113000Z
+SUMMARY:BBL vs Aimclub (Group Stage)
+DESCRIPTION:DraculaN Season 8 (Group Stage)\nBest of 1\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030892@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261215T114500Z
+DTEND:20261215T131500Z
+SUMMARY:Luminosity vs Monte (Group Stage)
+DESCRIPTION:DraculaN Season 8 (Group Stage)\nBest of 1\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030893@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261215T133000Z
+DTEND:20261215T150000Z
+SUMMARY:Aimclub vs WBT (Group Stage)
+DESCRIPTION:DraculaN Season 8 (Group Stage)\nBest of 1\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030894@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261215T151500Z
+DTEND:20261215T164500Z
+SUMMARY:Monte vs INFINITE (Group Stage)
+DESCRIPTION:DraculaN Season 8 (Group Stage)\nBest of 1\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030895@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261215T170000Z
+DTEND:20261215T183000Z
+SUMMARY:BBL vs WBT (Group Stage)
+DESCRIPTION:DraculaN Season 8 (Group Stage)\nBest of 1\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030896@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261215T184500Z
+DTEND:20261215T201500Z
+SUMMARY:Luminosity vs INFINITE (Group Stage)
+DESCRIPTION:DraculaN Season 8 (Group Stage)\nBest of 1\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030897@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T120000Z
+DTEND:20261216T150000Z
+SUMMARY:Inner Circle vs ILLYRIANS (Group Stage)
+DESCRIPTION:DraculaN Season 8 (Group Stage)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030898@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T120000Z
+DTEND:20261216T150000Z
+SUMMARY:Heroic vs PURE (Group Stage)
+DESCRIPTION:DraculaN Season 8 (Group Stage)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030899@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T120000Z
+DTEND:20261216T150000Z
+SUMMARY:HOTU vs 9INE (Group Stage)
+DESCRIPTION:DraculaN Season 8 (Group Stage)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030900@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T120000Z
+DTEND:20261216T150000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:DraculaN Season 8 (Group Stage)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030901@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T153000Z
+DTEND:20261216T183000Z
+SUMMARY:Envy vs Balkan Outlaws (Group Stage)
+DESCRIPTION:DraculaN Season 8 (Group Stage)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030902@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T153000Z
+DTEND:20261216T183000Z
+SUMMARY:Eternal Fire vs STATE (Group Stage)
+DESCRIPTION:DraculaN Season 8 (Group Stage)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030903@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T153000Z
+DTEND:20261216T183000Z
+SUMMARY:B8 vs Hype Tech (Group Stage)
+DESCRIPTION:DraculaN Season 8 (Group Stage)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030904@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T153000Z
+DTEND:20261216T183000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:DraculaN Season 8 (Group Stage)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030905@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T190000Z
+DTEND:20261216T220000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030906@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T190000Z
+DTEND:20261216T220000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030907@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T190000Z
+DTEND:20261216T220000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030908@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T190000Z
+DTEND:20261216T220000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030909@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261217T120000Z
+DTEND:20261217T150000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030910@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261217T120000Z
+DTEND:20261217T150000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030911@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261217T120000Z
+DTEND:20261217T150000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030912@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261217T120000Z
+DTEND:20261217T150000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030913@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261217T153000Z
+DTEND:20261217T183000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030914@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261217T153000Z
+DTEND:20261217T183000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030915@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261217T153000Z
+DTEND:20261217T183000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030916@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261217T153000Z
+DTEND:20261217T183000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030917@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261217T190000Z
+DTEND:20261217T220000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030918@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261217T190000Z
+DTEND:20261217T220000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030919@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261217T190000Z
+DTEND:20261217T220000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030920@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261217T190000Z
+DTEND:20261217T220000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030921@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261218T120000Z
+DTEND:20261218T150000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030922@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261218T120000Z
+DTEND:20261218T150000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030923@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261218T120000Z
+DTEND:20261218T150000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030924@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261218T120000Z
+DTEND:20261218T150000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030925@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261218T153000Z
+DTEND:20261218T183000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030926@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261218T153000Z
+DTEND:20261218T183000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030927@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261218T153000Z
+DTEND:20261218T183000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030928@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261218T153000Z
+DTEND:20261218T183000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030929@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261218T190000Z
+DTEND:20261218T220000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030930@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261218T190000Z
+DTEND:20261218T220000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030931@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261219T120000Z
+DTEND:20261219T150000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030932@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261219T120000Z
+DTEND:20261219T150000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030933@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261219T153000Z
+DTEND:20261219T183000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030934@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261219T190000Z
+DTEND:20261219T220000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030935@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261220T120000Z
+DTEND:20261220T150000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030936@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261220T153000Z
+DTEND:20261220T183000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:DraculaN Season 8 (Playoffs)\nBest of 3\nhttps://www.ron.comput
+ er/cs.html
+LOCATION:DraculaN Season 8
+END:VEVENT
+END:VCALENDAR

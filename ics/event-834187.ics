@@ -1,0 +1,129 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:European Pro League Regular Season 8 (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3027685@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261224T090000Z
+DTEND:20261224T120000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:European Pro League Regular Season 8 (Group Stage)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:European Pro League Regular Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029219@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261224T113000Z
+DTEND:20261224T143000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:European Pro League Regular Season 8 (Group Stage)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:European Pro League Regular Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029220@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261225T090000Z
+DTEND:20261225T120000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:European Pro League Regular Season 8 (Group Stage)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:European Pro League Regular Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029221@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261225T113000Z
+DTEND:20261225T143000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:European Pro League Regular Season 8 (Group Stage)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:European Pro League Regular Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029222@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261226T090000Z
+DTEND:20261226T120000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:European Pro League Regular Season 8 (Group Stage)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:European Pro League Regular Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029223@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261226T113000Z
+DTEND:20261226T143000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:European Pro League Regular Season 8 (Group Stage)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:European Pro League Regular Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029224@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261227T090000Z
+DTEND:20261227T120000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:European Pro League Regular Season 8 (Group Stage)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:European Pro League Regular Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029225@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261227T113000Z
+DTEND:20261227T143000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:European Pro League Regular Season 8 (Group Stage)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:European Pro League Regular Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029226@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261228T090000Z
+DTEND:20261228T120000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:European Pro League Regular Season 8 (Group Stage)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:European Pro League Regular Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029227@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261228T113000Z
+DTEND:20261228T143000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:European Pro League Regular Season 8 (Group Stage)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:European Pro League Regular Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029228@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261229T090000Z
+DTEND:20261229T120000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:European Pro League Regular Season 8 (Group Stage)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:European Pro League Regular Season 8
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029229@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261229T113000Z
+DTEND:20261229T143000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:European Pro League Regular Season 8 (Group Stage)\nBest of 3\n
+ https://www.ron.computer/cs.html
+LOCATION:European Pro League Regular Season 8
+END:VEVENT
+END:VCALENDAR

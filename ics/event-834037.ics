@@ -1,0 +1,399 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Roman Imperium Cup X (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3025757@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T090000Z
+DTEND:20261216T103000Z
+SUMMARY:Lazer Cats vs REVENIX (Group Stage)
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025758@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T090000Z
+DTEND:20261216T103000Z
+SUMMARY:Astral Authority vs Zotix (Group Stage)
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025759@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T090000Z
+DTEND:20261216T103000Z
+SUMMARY:NEXT vs WBT Academy (Group Stage)
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025760@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T101500Z
+DTEND:20261216T114500Z
+SUMMARY:WBT Academy vs Zotix (Group Stage)
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025761@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T101500Z
+DTEND:20261216T114500Z
+SUMMARY:Lazer Cats vs Astral Authority (Group Stage)
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025762@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T101500Z
+DTEND:20261216T114500Z
+SUMMARY:NEXT vs REVENIX (Group Stage)
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030985@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T113000Z
+DTEND:20261216T130000Z
+SUMMARY:WBT Academy vs Astral Authority (Group Stage)
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030986@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T113000Z
+DTEND:20261216T130000Z
+SUMMARY:Zotix vs REVENIX (Group Stage)
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030987@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T113000Z
+DTEND:20261216T130000Z
+SUMMARY:Lazer Cats vs NEXT (Group Stage)
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030988@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T124500Z
+DTEND:20261216T141500Z
+SUMMARY:REVENIX vs WBT Academy (Group Stage)
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030989@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T124500Z
+DTEND:20261216T141500Z
+SUMMARY:Lazer Cats vs Zotix (Group Stage)
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030990@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T124500Z
+DTEND:20261216T141500Z
+SUMMARY:Astral Authority vs NEXT (Group Stage)
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030991@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T140000Z
+DTEND:20261216T153000Z
+SUMMARY:Lazer Cats vs WBT Academy (Group Stage)
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030992@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T140000Z
+DTEND:20261216T153000Z
+SUMMARY:REVENIX vs Astral Authority (Group Stage)
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030993@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T140000Z
+DTEND:20261216T153000Z
+SUMMARY:Zotix vs NEXT (Group Stage)
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030994@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T160000Z
+DTEND:20261216T173000Z
+SUMMARY:Rebels vs BIG Academy (Group Stage)
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030995@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T160000Z
+DTEND:20261216T173000Z
+SUMMARY:Famalicao vs SemperFi (Group Stage)
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030996@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T171500Z
+DTEND:20261216T184500Z
+SUMMARY:Rebels vs SemperFi (Group Stage)
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030997@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T171500Z
+DTEND:20261216T184500Z
+SUMMARY:ABT vs BIG Academy (Group Stage)
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030998@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T183000Z
+DTEND:20261216T200000Z
+SUMMARY:Rebels vs ABT (Group Stage)
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030999@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T183000Z
+DTEND:20261216T200000Z
+SUMMARY:Famalicao vs BIG Academy (Group Stage)
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031000@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T194500Z
+DTEND:20261216T211500Z
+SUMMARY:Famalicao vs ABT (Group Stage)
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031001@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T194500Z
+DTEND:20261216T211500Z
+SUMMARY:BIG Academy vs SemperFi (Group Stage)
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031002@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T210000Z
+DTEND:20261216T223000Z
+SUMMARY:Rebels vs Famalicao (Group Stage)
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031003@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261216T210000Z
+DTEND:20261216T223000Z
+SUMMARY:ABT vs SemperFi (Group Stage)
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031004@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261217T110000Z
+DTEND:20261217T140000Z
+SUMMARY:M80 vs TBD (Group Stage)
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 3\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031005@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261217T110000Z
+DTEND:20261217T140000Z
+SUMMARY:sAw vs TBD (Group Stage)
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 3\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031006@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261217T150000Z
+DTEND:20261217T180000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:Roman Imperium Cup X (Playoffs)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031007@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261217T150000Z
+DTEND:20261217T180000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:Roman Imperium Cup X (Playoffs)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031008@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261217T180000Z
+DTEND:20261217T210000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:Roman Imperium Cup X (Playoffs)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031009@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261217T180000Z
+DTEND:20261217T210000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:Roman Imperium Cup X (Playoffs)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031010@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261218T110000Z
+DTEND:20261218T140000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:Roman Imperium Cup X (Playoffs)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031011@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261218T110000Z
+DTEND:20261218T140000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:Roman Imperium Cup X (Playoffs)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031012@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261218T150000Z
+DTEND:20261218T180000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:Roman Imperium Cup X (Playoffs)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031013@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261218T150000Z
+DTEND:20261218T180000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:Roman Imperium Cup X (Playoffs)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031014@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261218T180000Z
+DTEND:20261218T210000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:Roman Imperium Cup X (Playoffs)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031015@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261218T180000Z
+DTEND:20261218T210000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:Roman Imperium Cup X (Playoffs)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031016@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261219T120000Z
+DTEND:20261219T150000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:Roman Imperium Cup X (Playoffs)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031017@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261219T150000Z
+DTEND:20261219T180000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:Roman Imperium Cup X (Playoffs)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,149 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Johnny Speeds (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3019782@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261202T122500Z
+DTEND:20261202T152500Z
+SUMMARY:Johnny Speeds 2-1 BAKS
+DESCRIPTION:CCT 2026 Europe Series 16 (Group Stage)\nBest of 3\nhttps://www
+ .ron.computer/cs.html
+LOCATION:CCT 2026 Europe Series 16
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026846@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261203T140000Z
+DTEND:20261203T170000Z
+SUMMARY:WRAITH PCIFIC 0-2 Johnny Speeds
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026856@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261203T180000Z
+DTEND:20261203T210000Z
+SUMMARY:Magic 2-1 Johnny Speeds
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026865@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261204T140000Z
+DTEND:20261204T170000Z
+SUMMARY:Johnny Speeds 2-0 SAW Youngsters
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019792@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261204T180000Z
+DTEND:20261204T210000Z
+SUMMARY:ex-Zero Tenacity 2-0 Johnny Speeds
+DESCRIPTION:CCT 2026 Europe Series 16 (Group Stage)\nBest of 3\nhttps://www
+ .ron.computer/cs.html
+LOCATION:CCT 2026 Europe Series 16
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026868@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261204T180000Z
+DTEND:20261204T210000Z
+SUMMARY:33 1-2 Johnny Speeds
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026871@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261205T140000Z
+DTEND:20261205T170000Z
+SUMMARY:Inner Circle Academy 2-0 Johnny Speeds
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026872@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261205T180000Z
+DTEND:20261205T210000Z
+SUMMARY:PRIVATE 2-0 Johnny Speeds
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019798@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261206T120000Z
+DTEND:20261206T150000Z
+SUMMARY:Johnny Speeds 0-2 Leo
+DESCRIPTION:CCT 2026 Europe Series 16 (Group Stage)\nBest of 3\nhttps://www
+ .ron.computer/cs.html
+LOCATION:CCT 2026 Europe Series 16
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019801@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261207T120000Z
+DTEND:20261207T150000Z
+SUMMARY:Johnny Speeds 2-0 Lunacy
+DESCRIPTION:CCT 2026 Europe Series 16 (Group Stage)\nBest of 3\nhttps://www
+ .ron.computer/cs.html
+LOCATION:CCT 2026 Europe Series 16
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3024098@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261207T140000Z
+DTEND:20261207T170000Z
+SUMMARY:Virtus.Pro 2-0 Johnny Speeds
+DESCRIPTION:ESL Challenger League Season 52 - Cup #14 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #14 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026826@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261207T180000Z
+DTEND:20261207T210000Z
+SUMMARY:Johnny Speeds 0-2 Acend Club
+DESCRIPTION:ESL Challenger League Season 52 - Cup #14 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #14 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019808@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261209T150000Z
+DTEND:20261209T180000Z
+SUMMARY:Johnny Speeds 2-1 Spectre
+DESCRIPTION:CCT 2026 Europe Series 16 (Group Stage)\nBest of 3\nhttps://www
+ .ron.computer/cs.html
+LOCATION:CCT 2026 Europe Series 16
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019812@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261210T150000Z
+DTEND:20261210T180000Z
+SUMMARY:Envy 2-0 Johnny Speeds
+DESCRIPTION:CCT 2026 Europe Series 16 (Playoffs)\nBest of 3\nhttps://www.ro
+ n.computer/cs.html
+LOCATION:CCT 2026 Europe Series 16
+END:VEVENT
+END:VCALENDAR

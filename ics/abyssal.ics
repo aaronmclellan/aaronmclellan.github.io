@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Abyssal (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3027145@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261204T100000Z
+DTEND:20261204T130000Z
+SUMMARY:Abyssal 2-0 Zylic Gaming
+DESCRIPTION:ESL Challenger League Season 52 - Cup #4 Oceania (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #4 Oceania
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3027151@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261206T100000Z
+DTEND:20261206T130000Z
+SUMMARY:Abyssal 2-1 MARKnLARRY
+DESCRIPTION:ESL Challenger League Season 52 - Cup #4 Oceania (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #4 Oceania
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3027157@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261208T100000Z
+DTEND:20261208T130000Z
+SUMMARY:Abyssal 0-2 Ground Zero
+DESCRIPTION:ESL Challenger League Season 52 - Cup #4 Oceania (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #4 Oceania
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3027159@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261209T100000Z
+DTEND:20261209T130000Z
+SUMMARY:Abyssal 2-1 Rooster
+DESCRIPTION:ESL Challenger League Season 52 - Cup #4 Oceania (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #4 Oceania
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3027160@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261210T100000Z
+DTEND:20261210T130000Z
+SUMMARY:Ground Zero 1-2 Abyssal
+DESCRIPTION:ESL Challenger League Season 52 - Cup #4 Oceania (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #4 Oceania
+END:VEVENT
+END:VCALENDAR

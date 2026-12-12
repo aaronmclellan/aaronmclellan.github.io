@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Noir Verse (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3019769@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261129T090000Z
+DTEND:20261129T120000Z
+SUMMARY:Noir Verse 1-2 SAW Youngsters
+DESCRIPTION:CCT 2026 Europe Series 16 (Play-Ins)\nBest of 3\nhttps://www.ro
+ n.computer/cs.html
+LOCATION:CCT 2026 Europe Series 16
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019726@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261130T121500Z
+DTEND:20261130T151500Z
+SUMMARY:Team ACES 1-2 Noir Verse
+DESCRIPTION:CCT 2026 Europe Series 15 (Group Stage)\nBest of 3\nhttps://www
+ .ron.computer/cs.html
+LOCATION:CCT 2026 Europe Series 15
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019733@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261202T154000Z
+DTEND:20261202T184000Z
+SUMMARY:FORZE Reload 2-0 Noir Verse
+DESCRIPTION:CCT 2026 Europe Series 15 (Group Stage)\nBest of 3\nhttps://www
+ .ron.computer/cs.html
+LOCATION:CCT 2026 Europe Series 15
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019737@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261203T180000Z
+DTEND:20261203T210000Z
+SUMMARY:Butterfly 0-2 Noir Verse
+DESCRIPTION:CCT 2026 Europe Series 15 (Group Stage)\nBest of 3\nhttps://www
+ .ron.computer/cs.html
+LOCATION:CCT 2026 Europe Series 15
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019745@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261205T182500Z
+DTEND:20261205T212500Z
+SUMMARY:INFINITE 2-1 Noir Verse
+DESCRIPTION:CCT 2026 Europe Series 15 (Playoffs)\nBest of 3\nhttps://www.ro
+ n.computer/cs.html
+LOCATION:CCT 2026 Europe Series 15
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025636@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261207T091500Z
+DTEND:20261207T121500Z
+SUMMARY:Walczaki 0-2 Noir Verse
+DESCRIPTION:European Pro League Series 11 (Group Stage)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025645@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261211T113000Z
+DTEND:20261211T143000Z
+SUMMARY:Noir Verse 0-2 Glitch
+DESCRIPTION:European Pro League Series 11 (Group Stage)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025648@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261213T090000Z
+DTEND:20261213T120000Z
+SUMMARY:Noir Verse vs Fire Flux
+DESCRIPTION:European Pro League Series 11 (Group Stage)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+END:VCALENDAR

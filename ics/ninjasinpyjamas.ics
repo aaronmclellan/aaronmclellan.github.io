@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ninjas in Pyjamas (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3028244@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261129T060000Z
+DTEND:20261129T073000Z
+SUMMARY:Ninjas in Pyjamas 1-0 MIBR
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 1\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028526@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261130T121500Z
+DTEND:20261130T151500Z
+SUMMARY:Ninjas in Pyjamas 2-1 Natus Vincere
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028633@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261202T113000Z
+DTEND:20261202T143000Z
+SUMMARY:FURIA 2-0 Ninjas in Pyjamas
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028714@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261203T113000Z
+DTEND:20261203T143000Z
+SUMMARY:AURORA 1-2 Ninjas in Pyjamas
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028718@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261204T063000Z
+DTEND:20261204T093000Z
+SUMMARY:Falcons 0-2 Ninjas in Pyjamas
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028723@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261205T060000Z
+DTEND:20261205T090000Z
+SUMMARY:Ninjas in Pyjamas 0-2 Vitality
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3028729@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261206T060000Z
+DTEND:20261206T090000Z
+SUMMARY:Ninjas in Pyjamas 2-1 Legacy
+DESCRIPTION:PGL Major Singapore 2026 (Swiss Stage)\nBest of 3\nhttps://www.
+ ron.computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3029507@aaronmclellan.github.io
+DTSTAMP:20261212T153747Z
+DTSTART:20261210T090000Z
+DTEND:20261210T120000Z
+SUMMARY:G2 2-0 Ninjas in Pyjamas
+DESCRIPTION:PGL Major Singapore 2026 (Playoffs)\nBest of 3\nhttps://www.ron
+ .computer/cs.html
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+END:VCALENDAR
