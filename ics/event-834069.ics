@@ -1,0 +1,199 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ESEA League Season 59 - Europe Super Playoffs (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3031803@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261215T180000Z
+DTEND:20261215T210000Z
+SUMMARY:GALAXY 2-0 JOBMENS (Playoffs)
+DESCRIPTION:ESEA League Season 59 - Europe Super Playoffs (Playoffs)\nBest 
+ of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - Europe Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031801@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261215T183000Z
+DTEND:20261215T213000Z
+SUMMARY:aAa 2-0 ISTe (Playoffs)
+DESCRIPTION:ESEA League Season 59 - Europe Super Playoffs (Playoffs)\nBest 
+ of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - Europe Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031802@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261215T183000Z
+DTEND:20261215T213000Z
+SUMMARY:SPARX 2-0 USMA Esport (Playoffs)
+DESCRIPTION:ESEA League Season 59 - Europe Super Playoffs (Playoffs)\nBest 
+ of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - Europe Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031800@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261215T190000Z
+DTEND:20261215T220000Z
+SUMMARY:Fever Squad 2-0 WHYNOT (Playoffs)
+DESCRIPTION:ESEA League Season 59 - Europe Super Playoffs (Playoffs)\nBest 
+ of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - Europe Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031804@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261216T183000Z
+DTEND:20261216T213000Z
+SUMMARY:DEFEATERS 1-2 Fever Squad (Playoffs)
+DESCRIPTION:ESEA League Season 59 - Europe Super Playoffs (Playoffs)\nBest 
+ of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - Europe Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032008@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261216T183000Z
+DTEND:20261216T213000Z
+SUMMARY:LFO 1-2 aAa (Playoffs)
+DESCRIPTION:ESEA League Season 59 - Europe Super Playoffs (Playoffs)\nBest 
+ of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - Europe Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032009@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261216T183000Z
+DTEND:20261216T213000Z
+SUMMARY:RYBA67 2-1 SPARX (Playoffs)
+DESCRIPTION:ESEA League Season 59 - Europe Super Playoffs (Playoffs)\nBest 
+ of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - Europe Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032010@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261216T183000Z
+DTEND:20261216T213000Z
+SUMMARY:EX-EfAC 1-2 GALAXY (Playoffs)
+DESCRIPTION:ESEA League Season 59 - Europe Super Playoffs (Playoffs)\nBest 
+ of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - Europe Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032011@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261217T183000Z
+DTEND:20261217T213000Z
+SUMMARY:Borealis 2-0 GALAXY (Playoffs)
+DESCRIPTION:ESEA League Season 59 - Europe Super Playoffs (Playoffs)\nBest 
+ of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - Europe Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032374@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261217T183000Z
+DTEND:20261217T213000Z
+SUMMARY:VP.Prodigy 2-0 RYBA67 (Playoffs)
+DESCRIPTION:ESEA League Season 59 - Europe Super Playoffs (Playoffs)\nBest 
+ of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - Europe Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032375@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261217T183000Z
+DTEND:20261217T213000Z
+SUMMARY:TrafficPills 2-0 aAa (Playoffs)
+DESCRIPTION:ESEA League Season 59 - Europe Super Playoffs (Playoffs)\nBest 
+ of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - Europe Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032376@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261217T183000Z
+DTEND:20261217T213000Z
+SUMMARY:Fish123 2-0 Fever Squad (Playoffs)
+DESCRIPTION:ESEA League Season 59 - Europe Super Playoffs (Playoffs)\nBest 
+ of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - Europe Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032377@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261218T183000Z
+DTEND:20261218T213000Z
+SUMMARY:Falcons Force 2-0 Borealis (Playoffs)
+DESCRIPTION:ESEA League Season 59 - Europe Super Playoffs (Playoffs)\nBest 
+ of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - Europe Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032378@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261218T183000Z
+DTEND:20261218T213000Z
+SUMMARY:OLDBOYS PL 1-2 VP.Prodigy (Playoffs)
+DESCRIPTION:ESEA League Season 59 - Europe Super Playoffs (Playoffs)\nBest 
+ of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - Europe Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032379@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261218T183000Z
+DTEND:20261218T213000Z
+SUMMARY:BANGARANGA 0-2 TrafficPills (Playoffs)
+DESCRIPTION:ESEA League Season 59 - Europe Super Playoffs (Playoffs)\nBest 
+ of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - Europe Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032380@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261218T183000Z
+DTEND:20261218T213000Z
+SUMMARY:TTG Esports 2-0 Fish123 (Playoffs)
+DESCRIPTION:ESEA League Season 59 - Europe Super Playoffs (Playoffs)\nBest 
+ of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - Europe Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032381@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261219T170000Z
+DTEND:20261219T200000Z
+SUMMARY:Falcons Force vs VP.Prodigy (Playoffs)
+DESCRIPTION:ESEA League Season 59 - Europe Super Playoffs (Playoffs)\nBest 
+ of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - Europe Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032382@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261219T183000Z
+DTEND:20261219T213000Z
+SUMMARY:TTG Esports vs TrafficPills (Playoffs)
+DESCRIPTION:ESEA League Season 59 - Europe Super Playoffs (Playoffs)\nBest 
+ of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - Europe Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032383@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261220T183000Z
+DTEND:20261220T213000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:ESEA League Season 59 - Europe Super Playoffs (Playoffs)\nBest 
+ of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - Europe Super Playoffs
+END:VEVENT
+END:VCALENDAR

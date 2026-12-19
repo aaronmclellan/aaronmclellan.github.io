@@ -1,0 +1,159 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Epicbet Open #2 (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3031452@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261214T160000Z
+DTEND:20261214T190000Z
+SUMMARY:INFURITY vs Þór (Group Stage)
+DESCRIPTION:Epicbet Open #2 (Group Stage)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:Epicbet Open #2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031453@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261214T160000Z
+DTEND:20261214T190000Z
+SUMMARY:KOMANDA vs Leo SE (Group Stage)
+DESCRIPTION:Epicbet Open #2 (Group Stage)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:Epicbet Open #2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031454@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261214T190000Z
+DTEND:20261214T220000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:Epicbet Open #2 (Group Stage)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:Epicbet Open #2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031455@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261215T170000Z
+DTEND:20261215T200000Z
+SUMMARY:Þór vs Leo SE (Group Stage)
+DESCRIPTION:Epicbet Open #2 (Group Stage)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:Epicbet Open #2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031456@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261215T200000Z
+DTEND:20261215T230000Z
+SUMMARY:KOMANDA vs Leo SE (Group Stage)
+DESCRIPTION:Epicbet Open #2 (Group Stage)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:Epicbet Open #2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031457@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261216T160000Z
+DTEND:20261216T190000Z
+SUMMARY:KUUSAMO vs DUSTY (Group Stage)
+DESCRIPTION:Epicbet Open #2 (Group Stage)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:Epicbet Open #2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031458@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261216T160000Z
+DTEND:20261216T190000Z
+SUMMARY:MASONIC vs Vasteras (Group Stage)
+DESCRIPTION:Epicbet Open #2 (Group Stage)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:Epicbet Open #2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031459@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261216T190000Z
+DTEND:20261216T220000Z
+SUMMARY:DUSTY vs MASONIC (Group Stage)
+DESCRIPTION:Epicbet Open #2 (Group Stage)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:Epicbet Open #2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031460@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261217T170000Z
+DTEND:20261217T200000Z
+SUMMARY:KUUSAMO vs Vasteras (Group Stage)
+DESCRIPTION:Epicbet Open #2 (Group Stage)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:Epicbet Open #2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031461@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261217T200000Z
+DTEND:20261217T230000Z
+SUMMARY:DUSTY vs Vasteras (Group Stage)
+DESCRIPTION:Epicbet Open #2 (Group Stage)\nBest of 3\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:Epicbet Open #2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031462@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261218T160000Z
+DTEND:20261218T190000Z
+SUMMARY:INFURITY vs Vasteras (Playoffs)
+DESCRIPTION:Epicbet Open #2 (Playoffs)\nBest of 3\nhttps://www.ron.computer
+ /cs.html
+LOCATION:Epicbet Open #2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031463@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261218T190000Z
+DTEND:20261218T220000Z
+SUMMARY:MASONIC vs KOMANDA (Playoffs)
+DESCRIPTION:Epicbet Open #2 (Playoffs)\nBest of 3\nhttps://www.ron.computer
+ /cs.html
+LOCATION:Epicbet Open #2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031464@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261219T130000Z
+DTEND:20261219T160000Z
+SUMMARY:HAVU 2-1 MASONIC (Playoffs)
+DESCRIPTION:Epicbet Open #2 (Playoffs)\nBest of 3\nhttps://www.ron.computer
+ /cs.html
+LOCATION:Epicbet Open #2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031465@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261219T160000Z
+DTEND:20261219T190000Z
+SUMMARY:Spectre vs INFURITY (Playoffs)
+DESCRIPTION:Epicbet Open #2 (Playoffs)\nBest of 3\nhttps://www.ron.computer
+ /cs.html
+LOCATION:Epicbet Open #2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031466@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261219T190000Z
+DTEND:20261219T220000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:Epicbet Open #2 (Playoffs)\nBest of 3\nhttps://www.ron.computer
+ /cs.html
+LOCATION:Epicbet Open #2
+END:VEVENT
+END:VCALENDAR

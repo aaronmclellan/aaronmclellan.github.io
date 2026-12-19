@@ -1,0 +1,349 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:European Pro League Series 11 (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3025634@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261206T090000Z
+DTEND:20261206T120000Z
+SUMMARY:Leo 1-2 Drama (Group Stage)
+DESCRIPTION:European Pro League Series 11 (Group Stage)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025635@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261206T120000Z
+DTEND:20261206T150000Z
+SUMMARY:Vexar 2-1 DONSTU (Group Stage)
+DESCRIPTION:European Pro League Series 11 (Group Stage)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025636@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261207T091500Z
+DTEND:20261207T121500Z
+SUMMARY:Walczaki 0-2 Noir Verse (Group Stage)
+DESCRIPTION:European Pro League Series 11 (Group Stage)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025637@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261207T113000Z
+DTEND:20261207T143000Z
+SUMMARY:Fire Flux 0-2 Glitch (Group Stage)
+DESCRIPTION:European Pro League Series 11 (Group Stage)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025638@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261208T090000Z
+DTEND:20261208T120000Z
+SUMMARY:G2 Ares 2-1 Team Spirit Academy Green (Group Stage)
+DESCRIPTION:European Pro League Series 11 (Group Stage)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025639@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261208T120000Z
+DTEND:20261208T150000Z
+SUMMARY:Navi Junior 1-2 Prestige (Group Stage)
+DESCRIPTION:European Pro League Series 11 (Group Stage)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025641@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261209T090000Z
+DTEND:20261209T120000Z
+SUMMARY:cddx 0-2 Lunacy (Group Stage)
+DESCRIPTION:European Pro League Series 11 (Group Stage)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025640@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261209T114500Z
+DTEND:20261209T144500Z
+SUMMARY:Spectre 0-2 Tulpar Gaming (Group Stage)
+DESCRIPTION:European Pro League Series 11 (Group Stage)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025642@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261210T090000Z
+DTEND:20261210T120000Z
+SUMMARY:Leo 1-2 DONSTU (Group Stage)
+DESCRIPTION:European Pro League Series 11 (Group Stage)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025643@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261210T113000Z
+DTEND:20261210T143000Z
+SUMMARY:Drama 2-0 Vexar (Group Stage)
+DESCRIPTION:European Pro League Series 11 (Group Stage)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025644@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261211T090000Z
+DTEND:20261211T120000Z
+SUMMARY:Walczaki 0-2 Fire Flux (Group Stage)
+DESCRIPTION:European Pro League Series 11 (Group Stage)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025645@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261211T113000Z
+DTEND:20261211T143000Z
+SUMMARY:Noir Verse 0-2 Glitch (Group Stage)
+DESCRIPTION:European Pro League Series 11 (Group Stage)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025646@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261212T090000Z
+DTEND:20261212T120000Z
+SUMMARY:Team Spirit Academy Green 0-2 Navi Junior (Group Stage)
+DESCRIPTION:European Pro League Series 11 (Group Stage)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025647@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261212T113000Z
+DTEND:20261212T143000Z
+SUMMARY:G2 Ares 2-0 Prestige (Group Stage)
+DESCRIPTION:European Pro League Series 11 (Group Stage)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025648@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261213T090000Z
+DTEND:20261213T120000Z
+SUMMARY:Noir Verse 0-2 Fire Flux (Group Stage)
+DESCRIPTION:European Pro League Series 11 (Group Stage)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025650@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261214T090000Z
+DTEND:20261214T120000Z
+SUMMARY:Lunacy 0-2 Spectre (Group Stage)
+DESCRIPTION:European Pro League Series 11 (Group Stage)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025649@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261214T113000Z
+DTEND:20261214T143000Z
+SUMMARY:Prestige 0-2 Navi Junior (Group Stage)
+DESCRIPTION:European Pro League Series 11 (Group Stage)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025651@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261214T113000Z
+DTEND:20261214T143000Z
+SUMMARY:Vexar 0-2 DONSTU (Group Stage)
+DESCRIPTION:European Pro League Series 11 (Group Stage)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025652@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261215T091000Z
+DTEND:20261215T121000Z
+SUMMARY:GenOne 2-0 G2 Ares (Playoffs)
+DESCRIPTION:European Pro League Series 11 (Playoffs)\nBest of 3\nhttps://ww
+ w.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025653@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261215T113000Z
+DTEND:20261215T143000Z
+SUMMARY:Team NT 2-0 Drama (Playoffs)
+DESCRIPTION:European Pro League Series 11 (Playoffs)\nBest of 3\nhttps://ww
+ w.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025654@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261216T090000Z
+DTEND:20261216T120000Z
+SUMMARY:FORZE Reload 2-0 Tulpar Gaming (Playoffs)
+DESCRIPTION:European Pro League Series 11 (Playoffs)\nBest of 3\nhttps://ww
+ w.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025655@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261216T113000Z
+DTEND:20261216T143000Z
+SUMMARY:ex-INOX 0-2 Fire Flux (Playoffs)
+DESCRIPTION:European Pro League Series 11 (Playoffs)\nBest of 3\nhttps://ww
+ w.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025656@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261217T092500Z
+DTEND:20261217T122500Z
+SUMMARY:Phantom 2-1 DONSTU (Playoffs)
+DESCRIPTION:European Pro League Series 11 (Playoffs)\nBest of 3\nhttps://ww
+ w.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025657@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261217T123000Z
+DTEND:20261217T153000Z
+SUMMARY:Butterfly 1-2 Glitch (Playoffs)
+DESCRIPTION:European Pro League Series 11 (Playoffs)\nBest of 3\nhttps://ww
+ w.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025658@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261218T090000Z
+DTEND:20261218T120000Z
+SUMMARY:Acend 0-2 Navi Junior (Playoffs)
+DESCRIPTION:European Pro League Series 11 (Playoffs)\nBest of 3\nhttps://ww
+ w.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031858@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261218T113000Z
+DTEND:20261218T143000Z
+SUMMARY:QUAZAR 2-0 Spectre (Playoffs)
+DESCRIPTION:European Pro League Series 11 (Playoffs)\nBest of 3\nhttps://ww
+ w.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025660@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261219T090000Z
+DTEND:20261219T120000Z
+SUMMARY:GenOne 0-2 Team NT (Playoffs)
+DESCRIPTION:European Pro League Series 11 (Playoffs)\nBest of 3\nhttps://ww
+ w.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025661@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261219T114000Z
+DTEND:20261219T144000Z
+SUMMARY:Fire Flux 2-0 FORZE Reload (Playoffs)
+DESCRIPTION:European Pro League Series 11 (Playoffs)\nBest of 3\nhttps://ww
+ w.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025662@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261220T090000Z
+DTEND:20261220T120000Z
+SUMMARY:Phantom vs Glitch (Playoffs)
+DESCRIPTION:European Pro League Series 11 (Playoffs)\nBest of 3\nhttps://ww
+ w.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025663@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261220T113000Z
+DTEND:20261220T143000Z
+SUMMARY:Navi Junior vs QUAZAR (Playoffs)
+DESCRIPTION:European Pro League Series 11 (Playoffs)\nBest of 3\nhttps://ww
+ w.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025664@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261221T090000Z
+DTEND:20261221T120000Z
+SUMMARY:Fire Flux vs Team NT (Playoffs)
+DESCRIPTION:European Pro League Series 11 (Playoffs)\nBest of 3\nhttps://ww
+ w.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025665@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261221T113000Z
+DTEND:20261221T143000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:European Pro League Series 11 (Playoffs)\nBest of 3\nhttps://ww
+ w.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025666@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261222T090000Z
+DTEND:20261222T120000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:European Pro League Series 11 (Playoffs)\nBest of 3\nhttps://ww
+ w.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025667@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261223T090000Z
+DTEND:20261223T140000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:European Pro League Series 11 (Playoffs)\nBest of 5\nhttps://ww
+ w.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,299 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IESF World Esports Championship 2026 - CS2 (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3032118@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261216T093000Z
+DTEND:20261216T110000Z
+SUMMARY:Romania vs Iran (Group Stage)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Group Stage)\nBest 
+ of 1\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032119@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261216T093000Z
+DTEND:20261216T110000Z
+SUMMARY:Mongolia vs Australia (Group Stage)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Group Stage)\nBest 
+ of 1\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032120@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261216T093000Z
+DTEND:20261216T110000Z
+SUMMARY:Argentina vs South Africa (Group Stage)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Group Stage)\nBest 
+ of 1\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032121@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261216T110000Z
+DTEND:20261216T123000Z
+SUMMARY:Romania vs Australia (Group Stage)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Group Stage)\nBest 
+ of 1\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032122@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261216T110000Z
+DTEND:20261216T123000Z
+SUMMARY:Iran vs Argentina (Group Stage)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Group Stage)\nBest 
+ of 1\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032123@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261216T110000Z
+DTEND:20261216T123000Z
+SUMMARY:Mongolia vs South Africa (Group Stage)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Group Stage)\nBest 
+ of 1\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032124@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261216T123000Z
+DTEND:20261216T140000Z
+SUMMARY:Indonesia vs Iraq (Group Stage)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Group Stage)\nBest 
+ of 1\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032125@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261216T123000Z
+DTEND:20261216T140000Z
+SUMMARY:Kazakhstan vs United States (Group Stage)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Group Stage)\nBest 
+ of 1\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032126@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261216T123000Z
+DTEND:20261216T140000Z
+SUMMARY:Lithuania vs Egypt (Group Stage)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Group Stage)\nBest 
+ of 1\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032127@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261217T060000Z
+DTEND:20261217T073000Z
+SUMMARY:Indonesia vs United States (Group Stage)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Group Stage)\nBest 
+ of 1\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032128@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261217T060000Z
+DTEND:20261217T073000Z
+SUMMARY:Iraq vs Egypt (Group Stage)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Group Stage)\nBest 
+ of 1\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032129@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261217T060000Z
+DTEND:20261217T073000Z
+SUMMARY:Lithuania vs Kazakhstan (Group Stage)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Group Stage)\nBest 
+ of 1\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032130@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261217T073000Z
+DTEND:20261217T090000Z
+SUMMARY:Romania vs Argentina (Group Stage)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Group Stage)\nBest 
+ of 1\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032131@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261217T073000Z
+DTEND:20261217T090000Z
+SUMMARY:Australia vs South Africa (Group Stage)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Group Stage)\nBest 
+ of 1\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032132@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261217T073000Z
+DTEND:20261217T090000Z
+SUMMARY:Mongolia vs Iran (Group Stage)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Group Stage)\nBest 
+ of 1\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032133@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261218T030000Z
+DTEND:20261218T043000Z
+SUMMARY:Indonesia vs Egypt (Group Stage)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Group Stage)\nBest 
+ of 1\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032134@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261218T030000Z
+DTEND:20261218T043000Z
+SUMMARY:Lithuania vs United States (Group Stage)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Group Stage)\nBest 
+ of 1\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032135@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261218T030000Z
+DTEND:20261218T043000Z
+SUMMARY:Kazakhstan vs Iraq (Group Stage)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Group Stage)\nBest 
+ of 1\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032136@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261218T043000Z
+DTEND:20261218T060000Z
+SUMMARY:Romania vs South Africa (Group Stage)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Group Stage)\nBest 
+ of 1\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032137@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261218T043000Z
+DTEND:20261218T060000Z
+SUMMARY:Mongolia vs Argentina (Group Stage)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Group Stage)\nBest 
+ of 1\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032138@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261218T043000Z
+DTEND:20261218T060000Z
+SUMMARY:Iran vs Australia (Group Stage)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Group Stage)\nBest 
+ of 1\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032139@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261218T060000Z
+DTEND:20261218T090000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Playoffs)\nBest of 
+ 3\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032140@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261218T060000Z
+DTEND:20261218T090000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Playoffs)\nBest of 
+ 3\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032141@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261218T100000Z
+DTEND:20261218T130000Z
+SUMMARY:Lithuania vs Iran (Playoffs)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Playoffs)\nBest of 
+ 3\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032142@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261218T100000Z
+DTEND:20261218T130000Z
+SUMMARY:Romania vs Indonesia (Playoffs)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Playoffs)\nBest of 
+ 3\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032143@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261219T030000Z
+DTEND:20261219T060000Z
+SUMMARY:Mongolia vs Kazakhstan (Playoffs)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Playoffs)\nBest of 
+ 3\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032144@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261219T060000Z
+DTEND:20261219T090000Z
+SUMMARY:Lithuania vs Romania (Playoffs)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Playoffs)\nBest of 
+ 3\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032145@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261220T030000Z
+DTEND:20261220T060000Z
+SUMMARY:Mongolia vs Romania (Playoffs)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Playoffs)\nBest of 
+ 3\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032146@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261220T060000Z
+DTEND:20261220T090000Z
+SUMMARY:Kazakhstan vs Lithuania (Playoffs)
+DESCRIPTION:IESF World Esports Championship 2026 - CS2 (Playoffs)\nBest of 
+ 3\nhttps://www.ron.computer/cs.html
+LOCATION:IESF World Esports Championship 2026 - CS2
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Imperial (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3030859@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261217T221000Z
+DTEND:20261218T011000Z
+SUMMARY:BARCA 2-0 Imperial
+DESCRIPTION:ESL Challenger League Season 52 - South America Finals (Playoff
+ s)\nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - South America Finals
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033018@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20270102T210000Z
+DTEND:20270103T000000Z
+SUMMARY:Imperial vs TBD
+DESCRIPTION:BLAST Bounty Season 1 2027 - South American Qualifier (Qualifie
+ rs)\nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:BLAST Bounty Season 1 2027 - South American Qualifier
+END:VEVENT
+END:VCALENDAR

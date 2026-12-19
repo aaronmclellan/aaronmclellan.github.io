@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BLAST Bounty Season 1 2027 - European Qualifier (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3032998@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20270102T100000Z
+DTEND:20270102T130000Z
+SUMMARY:BIG vs TBD (Qualifiers)
+DESCRIPTION:BLAST Bounty Season 1 2027 - European Qualifier (Qualifiers)\nB
+ est of 3\nhttps://www.ron.computer/cs.html
+LOCATION:BLAST Bounty Season 1 2027 - European Qualifier
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032999@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20270102T130000Z
+DTEND:20270102T160000Z
+SUMMARY:Inner Circle vs Iberian Soul (Qualifiers)
+DESCRIPTION:BLAST Bounty Season 1 2027 - European Qualifier (Qualifiers)\nB
+ est of 3\nhttps://www.ron.computer/cs.html
+LOCATION:BLAST Bounty Season 1 2027 - European Qualifier
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033000@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20270102T160000Z
+DTEND:20270102T190000Z
+SUMMARY:Fnatic vs Johnny Speeds (Qualifiers)
+DESCRIPTION:BLAST Bounty Season 1 2027 - European Qualifier (Qualifiers)\nB
+ est of 3\nhttps://www.ron.computer/cs.html
+LOCATION:BLAST Bounty Season 1 2027 - European Qualifier
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033001@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20270102T190000Z
+DTEND:20270102T220000Z
+SUMMARY:Virtus.Pro vs LUNTIKI (Qualifiers)
+DESCRIPTION:BLAST Bounty Season 1 2027 - European Qualifier (Qualifiers)\nB
+ est of 3\nhttps://www.ron.computer/cs.html
+LOCATION:BLAST Bounty Season 1 2027 - European Qualifier
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033002@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20270103T140000Z
+DTEND:20270103T170000Z
+SUMMARY:TBD vs TBD (Qualifiers)
+DESCRIPTION:BLAST Bounty Season 1 2027 - European Qualifier (Qualifiers)\nB
+ est of 3\nhttps://www.ron.computer/cs.html
+LOCATION:BLAST Bounty Season 1 2027 - European Qualifier
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033003@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20270103T170000Z
+DTEND:20270103T200000Z
+SUMMARY:TBD vs TBD (Qualifiers)
+DESCRIPTION:BLAST Bounty Season 1 2027 - European Qualifier (Qualifiers)\nB
+ est of 3\nhttps://www.ron.computer/cs.html
+LOCATION:BLAST Bounty Season 1 2027 - European Qualifier
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033004@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20270104T110000Z
+DTEND:20270104T140000Z
+SUMMARY:TBD vs TBD (Qualifiers)
+DESCRIPTION:BLAST Bounty Season 1 2027 - European Qualifier (Qualifiers)\nB
+ est of 3\nhttps://www.ron.computer/cs.html
+LOCATION:BLAST Bounty Season 1 2027 - European Qualifier
+END:VEVENT
+END:VCALENDAR

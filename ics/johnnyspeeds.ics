@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Johnny Speeds (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3026872@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261205T180000Z
+DTEND:20261205T210000Z
+SUMMARY:PRIVATE 2-0 Johnny Speeds
+DESCRIPTION:ESL Challenger League Season 52 - Cup #13 Europe (Playoffs)\nBe
+ st of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #13 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019798@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261206T120000Z
+DTEND:20261206T150000Z
+SUMMARY:Johnny Speeds 0-2 Leo
+DESCRIPTION:CCT 2026 Europe Series 16 (Group Stage)\nBest of 3\nhttps://www
+ .ron.computer/cs.html
+LOCATION:CCT 2026 Europe Series 16
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019801@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261207T120000Z
+DTEND:20261207T150000Z
+SUMMARY:Johnny Speeds 2-0 Lunacy
+DESCRIPTION:CCT 2026 Europe Series 16 (Group Stage)\nBest of 3\nhttps://www
+ .ron.computer/cs.html
+LOCATION:CCT 2026 Europe Series 16
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3024098@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261207T140000Z
+DTEND:20261207T170000Z
+SUMMARY:Virtus.Pro 2-0 Johnny Speeds
+DESCRIPTION:ESL Challenger League Season 52 - Cup #14 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #14 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026826@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261207T180000Z
+DTEND:20261207T210000Z
+SUMMARY:Johnny Speeds 0-2 Acend Club
+DESCRIPTION:ESL Challenger League Season 52 - Cup #14 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #14 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019808@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261209T150000Z
+DTEND:20261209T180000Z
+SUMMARY:Johnny Speeds 2-1 Spectre
+DESCRIPTION:CCT 2026 Europe Series 16 (Group Stage)\nBest of 3\nhttps://www
+ .ron.computer/cs.html
+LOCATION:CCT 2026 Europe Series 16
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019812@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261210T150000Z
+DTEND:20261210T180000Z
+SUMMARY:Envy 2-0 Johnny Speeds
+DESCRIPTION:CCT 2026 Europe Series 16 (Playoffs)\nBest of 3\nhttps://www.ro
+ n.computer/cs.html
+LOCATION:CCT 2026 Europe Series 16
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033000@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20270102T160000Z
+DTEND:20270102T190000Z
+SUMMARY:Fnatic vs Johnny Speeds
+DESCRIPTION:BLAST Bounty Season 1 2027 - European Qualifier (Qualifiers)\nB
+ est of 3\nhttps://www.ron.computer/cs.html
+LOCATION:BLAST Bounty Season 1 2027 - European Qualifier
+END:VEVENT
+END:VCALENDAR

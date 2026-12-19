@@ -1,0 +1,149 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ESEA League Season 59 - North America Super Playoffs (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3031795@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261217T013000Z
+DTEND:20261217T043000Z
+SUMMARY:crazy minecraft hangover 0-2 Milk Esports (Playoffs)
+DESCRIPTION:ESEA League Season 59 - North America Super Playoffs (Playoffs)
+ \nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - North America Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031796@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261217T013000Z
+DTEND:20261217T043000Z
+SUMMARY:FarmVille 2-0 Orbit Esports (Playoffs)
+DESCRIPTION:ESEA League Season 59 - North America Super Playoffs (Playoffs)
+ \nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - North America Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031798@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261217T013000Z
+DTEND:20261217T043000Z
+SUMMARY:Swole Patrol 2-1 Keep Talking (Playoffs)
+DESCRIPTION:ESEA League Season 59 - North America Super Playoffs (Playoffs)
+ \nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - North America Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031797@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261217T030000Z
+DTEND:20261217T060000Z
+SUMMARY:The ESEA Clout Tokens 0-2 The Milkmen (Playoffs)
+DESCRIPTION:ESEA League Season 59 - North America Super Playoffs (Playoffs)
+ \nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - North America Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032385@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261218T013000Z
+DTEND:20261218T043000Z
+SUMMARY:flowstate 1-2 Swole Patrol (Playoffs)
+DESCRIPTION:ESEA League Season 59 - North America Super Playoffs (Playoffs)
+ \nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - North America Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032386@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261218T013000Z
+DTEND:20261218T043000Z
+SUMMARY:KAIRO 2-1 Milk Esports (Playoffs)
+DESCRIPTION:ESEA League Season 59 - North America Super Playoffs (Playoffs)
+ \nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - North America Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032387@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261218T013000Z
+DTEND:20261218T043000Z
+SUMMARY:Sedated 0-2 FarmVille (Playoffs)
+DESCRIPTION:ESEA League Season 59 - North America Super Playoffs (Playoffs)
+ \nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - North America Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031799@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261218T020000Z
+DTEND:20261218T050000Z
+SUMMARY:feet67 2-0 The Milkmen (Playoffs)
+DESCRIPTION:ESEA League Season 59 - North America Super Playoffs (Playoffs)
+ \nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - North America Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032388@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261219T013000Z
+DTEND:20261219T043000Z
+SUMMARY:LAG 0-2 KAIRO (Playoffs)
+DESCRIPTION:ESEA League Season 59 - North America Super Playoffs (Playoffs)
+ \nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - North America Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032972@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261219T013000Z
+DTEND:20261219T043000Z
+SUMMARY:1 JIN 1-2 feet67 (Playoffs)
+DESCRIPTION:ESEA League Season 59 - North America Super Playoffs (Playoffs)
+ \nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - North America Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032389@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261219T020000Z
+DTEND:20261219T050000Z
+SUMMARY:Marsborne 2-0 Swole Patrol (Playoffs)
+DESCRIPTION:ESEA League Season 59 - North America Super Playoffs (Playoffs)
+ \nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - North America Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032390@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261220T010000Z
+DTEND:20261220T040000Z
+SUMMARY:Marsborne vs feet67 (Playoffs)
+DESCRIPTION:ESEA League Season 59 - North America Super Playoffs (Playoffs)
+ \nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - North America Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032996@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261220T013000Z
+DTEND:20261220T043000Z
+SUMMARY:KAIRO vs FarmVille (Playoffs)
+DESCRIPTION:ESEA League Season 59 - North America Super Playoffs (Playoffs)
+ \nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - North America Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032997@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261221T013000Z
+DTEND:20261221T043000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:ESEA League Season 59 - North America Super Playoffs (Playoffs)
+ \nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - North America Super Playoffs
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NT (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3019797@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261206T090000Z
+DTEND:20261206T120000Z
+SUMMARY:Team NT 2-0 Lunacy
+DESCRIPTION:CCT 2026 Europe Series 16 (Group Stage)\nBest of 3\nhttps://www
+ .ron.computer/cs.html
+LOCATION:CCT 2026 Europe Series 16
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026824@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261207T140000Z
+DTEND:20261207T170000Z
+SUMMARY:Team NT 0-2 Betclic Apogee
+DESCRIPTION:ESL Challenger League Season 52 - Cup #14 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #14 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3026832@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261207T180000Z
+DTEND:20261207T210000Z
+SUMMARY:33 2-1 Team NT
+DESCRIPTION:ESL Challenger League Season 52 - Cup #14 Europe (Group Stage)\
+ nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Cup #14 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019804@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261208T120000Z
+DTEND:20261208T150000Z
+SUMMARY:Team NT 2-0 Leo
+DESCRIPTION:CCT 2026 Europe Series 16 (Group Stage)\nBest of 3\nhttps://www
+ .ron.computer/cs.html
+LOCATION:CCT 2026 Europe Series 16
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3019810@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261210T093000Z
+DTEND:20261210T123000Z
+SUMMARY:Acend 2-1 Team NT
+DESCRIPTION:CCT 2026 Europe Series 16 (Playoffs)\nBest of 3\nhttps://www.ro
+ n.computer/cs.html
+LOCATION:CCT 2026 Europe Series 16
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025653@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261215T113000Z
+DTEND:20261215T143000Z
+SUMMARY:Team NT 2-0 Drama
+DESCRIPTION:European Pro League Series 11 (Playoffs)\nBest of 3\nhttps://ww
+ w.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025660@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261219T090000Z
+DTEND:20261219T120000Z
+SUMMARY:GenOne 0-2 Team NT
+DESCRIPTION:European Pro League Series 11 (Playoffs)\nBest of 3\nhttps://ww
+ w.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025664@aaronmclellan.github.io
+DTSTAMP:20261219T170814Z
+DTSTART:20261221T090000Z
+DTEND:20261221T120000Z
+SUMMARY:Fire Flux vs Team NT
+DESCRIPTION:European Pro League Series 11 (Playoffs)\nBest of 3\nhttps://ww
+ w.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+END:VCALENDAR
