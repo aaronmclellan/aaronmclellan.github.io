@@ -1,0 +1,259 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CCT 2027 Contenders Europe Series 1 (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3031203@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270110T163000Z
+DTEND:20270110T193000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:CCT 2027 Contenders Europe Series 1 (Playoffs)\nBest of 3\nhttp
+ s://www.ron.computer/cs.html
+LOCATION:CCT 2027 Contenders Europe Series 1
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031204@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270110T163000Z
+DTEND:20270110T193000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:CCT 2027 Contenders Europe Series 1 (Playoffs)\nBest of 3\nhttp
+ s://www.ron.computer/cs.html
+LOCATION:CCT 2027 Contenders Europe Series 1
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031205@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270110T191500Z
+DTEND:20270110T221500Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:CCT 2027 Contenders Europe Series 1 (Playoffs)\nBest of 3\nhttp
+ s://www.ron.computer/cs.html
+LOCATION:CCT 2027 Contenders Europe Series 1
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031206@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270110T191500Z
+DTEND:20270110T221500Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:CCT 2027 Contenders Europe Series 1 (Playoffs)\nBest of 3\nhttp
+ s://www.ron.computer/cs.html
+LOCATION:CCT 2027 Contenders Europe Series 1
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031207@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270111T163000Z
+DTEND:20270111T193000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:CCT 2027 Contenders Europe Series 1 (Playoffs)\nBest of 3\nhttp
+ s://www.ron.computer/cs.html
+LOCATION:CCT 2027 Contenders Europe Series 1
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031208@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270111T163000Z
+DTEND:20270111T193000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:CCT 2027 Contenders Europe Series 1 (Playoffs)\nBest of 3\nhttp
+ s://www.ron.computer/cs.html
+LOCATION:CCT 2027 Contenders Europe Series 1
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031209@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270111T191500Z
+DTEND:20270111T221500Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:CCT 2027 Contenders Europe Series 1 (Playoffs)\nBest of 3\nhttp
+ s://www.ron.computer/cs.html
+LOCATION:CCT 2027 Contenders Europe Series 1
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031210@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270111T191500Z
+DTEND:20270111T221500Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:CCT 2027 Contenders Europe Series 1 (Playoffs)\nBest of 3\nhttp
+ s://www.ron.computer/cs.html
+LOCATION:CCT 2027 Contenders Europe Series 1
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031211@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270112T163000Z
+DTEND:20270112T193000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:CCT 2027 Contenders Europe Series 1 (Playoffs)\nBest of 3\nhttp
+ s://www.ron.computer/cs.html
+LOCATION:CCT 2027 Contenders Europe Series 1
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031212@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270112T163000Z
+DTEND:20270112T193000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:CCT 2027 Contenders Europe Series 1 (Playoffs)\nBest of 3\nhttp
+ s://www.ron.computer/cs.html
+LOCATION:CCT 2027 Contenders Europe Series 1
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031213@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270112T191500Z
+DTEND:20270112T221500Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:CCT 2027 Contenders Europe Series 1 (Playoffs)\nBest of 3\nhttp
+ s://www.ron.computer/cs.html
+LOCATION:CCT 2027 Contenders Europe Series 1
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031214@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270112T191500Z
+DTEND:20270112T221500Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:CCT 2027 Contenders Europe Series 1 (Playoffs)\nBest of 3\nhttp
+ s://www.ron.computer/cs.html
+LOCATION:CCT 2027 Contenders Europe Series 1
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031215@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270113T163000Z
+DTEND:20270113T193000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:CCT 2027 Contenders Europe Series 1 (Playoffs)\nBest of 3\nhttp
+ s://www.ron.computer/cs.html
+LOCATION:CCT 2027 Contenders Europe Series 1
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031216@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270113T163000Z
+DTEND:20270113T193000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:CCT 2027 Contenders Europe Series 1 (Playoffs)\nBest of 3\nhttp
+ s://www.ron.computer/cs.html
+LOCATION:CCT 2027 Contenders Europe Series 1
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031217@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270113T191500Z
+DTEND:20270113T221500Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:CCT 2027 Contenders Europe Series 1 (Playoffs)\nBest of 3\nhttp
+ s://www.ron.computer/cs.html
+LOCATION:CCT 2027 Contenders Europe Series 1
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031218@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270113T191500Z
+DTEND:20270113T221500Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:CCT 2027 Contenders Europe Series 1 (Playoffs)\nBest of 3\nhttp
+ s://www.ron.computer/cs.html
+LOCATION:CCT 2027 Contenders Europe Series 1
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031219@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270114T163000Z
+DTEND:20270114T193000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:CCT 2027 Contenders Europe Series 1 (Playoffs)\nBest of 3\nhttp
+ s://www.ron.computer/cs.html
+LOCATION:CCT 2027 Contenders Europe Series 1
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031220@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270114T163000Z
+DTEND:20270114T193000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:CCT 2027 Contenders Europe Series 1 (Playoffs)\nBest of 3\nhttp
+ s://www.ron.computer/cs.html
+LOCATION:CCT 2027 Contenders Europe Series 1
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031221@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270114T191500Z
+DTEND:20270114T221500Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:CCT 2027 Contenders Europe Series 1 (Playoffs)\nBest of 3\nhttp
+ s://www.ron.computer/cs.html
+LOCATION:CCT 2027 Contenders Europe Series 1
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031222@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270114T191500Z
+DTEND:20270114T221500Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:CCT 2027 Contenders Europe Series 1 (Playoffs)\nBest of 3\nhttp
+ s://www.ron.computer/cs.html
+LOCATION:CCT 2027 Contenders Europe Series 1
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031223@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270115T163000Z
+DTEND:20270115T193000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:CCT 2027 Contenders Europe Series 1 (Playoffs)\nBest of 3\nhttp
+ s://www.ron.computer/cs.html
+LOCATION:CCT 2027 Contenders Europe Series 1
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031224@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270115T163000Z
+DTEND:20270115T193000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:CCT 2027 Contenders Europe Series 1 (Playoffs)\nBest of 3\nhttp
+ s://www.ron.computer/cs.html
+LOCATION:CCT 2027 Contenders Europe Series 1
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031225@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270115T191500Z
+DTEND:20270115T221500Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:CCT 2027 Contenders Europe Series 1 (Playoffs)\nBest of 3\nhttp
+ s://www.ron.computer/cs.html
+LOCATION:CCT 2027 Contenders Europe Series 1
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031226@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270115T191500Z
+DTEND:20270115T221500Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:CCT 2027 Contenders Europe Series 1 (Playoffs)\nBest of 3\nhttp
+ s://www.ron.computer/cs.html
+LOCATION:CCT 2027 Contenders Europe Series 1
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031227@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270116T163000Z
+DTEND:20270116T193000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:CCT 2027 Contenders Europe Series 1 (Playoffs)\nBest of 3\nhttp
+ s://www.ron.computer/cs.html
+LOCATION:CCT 2027 Contenders Europe Series 1
+END:VEVENT
+END:VCALENDAR

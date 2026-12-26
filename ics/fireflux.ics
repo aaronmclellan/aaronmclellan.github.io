@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fire Flux (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3025648@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261213T090000Z
+DTEND:20261213T120000Z
+SUMMARY:Noir Verse 0-2 Fire Flux
+DESCRIPTION:European Pro League Series 11 (Group Stage)\nBest of 3\nhttps:/
+ /www.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031564@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261214T140000Z
+DTEND:20261214T170000Z
+SUMMARY:Fire Flux 1-2 Metizport
+DESCRIPTION:ESL Challenger League Season 52 - Europe Finals (Playoffs)\nBes
+ t of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Europe Finals
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031574@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261215T140000Z
+DTEND:20261215T170000Z
+SUMMARY:mouz NXT 1-2 Fire Flux
+DESCRIPTION:ESL Challenger League Season 52 - Europe Finals (Playoffs)\nBes
+ t of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Europe Finals
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031578@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261215T180000Z
+DTEND:20261215T210000Z
+SUMMARY:Inner Circle Academy 2-1 Fire Flux
+DESCRIPTION:ESL Challenger League Season 52 - Europe Finals (Playoffs)\nBes
+ t of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Europe Finals
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025655@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261216T113000Z
+DTEND:20261216T143000Z
+SUMMARY:ex-INOX 0-2 Fire Flux
+DESCRIPTION:European Pro League Series 11 (Playoffs)\nBest of 3\nhttps://ww
+ w.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025661@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261219T114000Z
+DTEND:20261219T144000Z
+SUMMARY:Fire Flux 2-0 FORZE Reload
+DESCRIPTION:European Pro League Series 11 (Playoffs)\nBest of 3\nhttps://ww
+ w.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025664@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261221T090000Z
+DTEND:20261221T120000Z
+SUMMARY:Fire Flux 2-1 Team NT
+DESCRIPTION:European Pro League Series 11 (Playoffs)\nBest of 3\nhttps://ww
+ w.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025667@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261223T090000Z
+DTEND:20261223T140000Z
+SUMMARY:Fire Flux 3-0 Navi Junior
+DESCRIPTION:European Pro League Series 11 (Playoffs)\nBest of 5\nhttps://ww
+ w.ron.computer/cs.html
+LOCATION:European Pro League Series 11
+END:VEVENT
+END:VCALENDAR

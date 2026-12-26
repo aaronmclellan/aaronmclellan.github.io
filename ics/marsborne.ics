@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Marsborne (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3031020@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261214T010000Z
+DTEND:20261214T060000Z
+SUMMARY:regain 2-3 Marsborne
+DESCRIPTION:Crossfire Season 7 (Playoffs)\nBest of 5\nhttps://www.ron.compu
+ ter/cs.html
+LOCATION:Crossfire Season 7
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031623@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261218T020000Z
+DTEND:20261218T050000Z
+SUMMARY:Marsborne 0-2 LAG
+DESCRIPTION:ESL Challenger League Season 52 - North America Finals (Playoff
+ s)\nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - North America Finals
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032389@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261219T020000Z
+DTEND:20261219T050000Z
+SUMMARY:Marsborne 2-0 Swole Patrol
+DESCRIPTION:ESEA League Season 59 - North America Super Playoffs (Playoffs)
+ \nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - North America Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032390@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261220T010000Z
+DTEND:20261220T040000Z
+SUMMARY:Marsborne 2-0 feet67
+DESCRIPTION:ESEA League Season 59 - North America Super Playoffs (Playoffs)
+ \nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - North America Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032997@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261221T013000Z
+DTEND:20261221T043000Z
+SUMMARY:Marsborne 2-0 FarmVille
+DESCRIPTION:ESEA League Season 59 - North America Super Playoffs (Playoffs)
+ \nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - North America Super Playoffs
+END:VEVENT
+END:VCALENDAR

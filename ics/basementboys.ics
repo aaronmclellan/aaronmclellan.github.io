@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BASEMENT BOYS (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3031563@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261214T140000Z
+DTEND:20261214T170000Z
+SUMMARY:Basement Boys 2-0 mouz NXT
+DESCRIPTION:ESL Challenger League Season 52 - Europe Finals (Playoffs)\nBes
+ t of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Europe Finals
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031570@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261214T180000Z
+DTEND:20261214T210000Z
+SUMMARY:Basement Boys 0-2 Metizport
+DESCRIPTION:ESL Challenger League Season 52 - Europe Finals (Playoffs)\nBes
+ t of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Europe Finals
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031579@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261215T180000Z
+DTEND:20261215T210000Z
+SUMMARY:Basement Boys 1-2 Sökerorg
+DESCRIPTION:ESL Challenger League Season 52 - Europe Finals (Playoffs)\nBes
+ t of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Europe Finals
+END:VEVENT
+END:VCALENDAR

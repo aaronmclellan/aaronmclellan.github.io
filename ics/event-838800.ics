@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BLAST Bounty Season 1 2027 - Asian Qualifier (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3033023@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270102T050000Z
+DTEND:20270102T080000Z
+SUMMARY:Chinggis Warriors vs TBD (Qualifiers)
+DESCRIPTION:BLAST Bounty Season 1 2027 - Asian Qualifier (Qualifiers)\nBest
+  of 3\nhttps://www.ron.computer/cs.html
+LOCATION:BLAST Bounty Season 1 2027 - Asian Qualifier
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033024@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270102T070000Z
+DTEND:20270102T100000Z
+SUMMARY:5star vs TBD (Qualifiers)
+DESCRIPTION:BLAST Bounty Season 1 2027 - Asian Qualifier (Qualifiers)\nBest
+  of 3\nhttps://www.ron.computer/cs.html
+LOCATION:BLAST Bounty Season 1 2027 - Asian Qualifier
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033025@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270102T090000Z
+DTEND:20270102T120000Z
+SUMMARY:TYLOO vs TBD (Qualifiers)
+DESCRIPTION:BLAST Bounty Season 1 2027 - Asian Qualifier (Qualifiers)\nBest
+  of 3\nhttps://www.ron.computer/cs.html
+LOCATION:BLAST Bounty Season 1 2027 - Asian Qualifier
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033026@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270102T110000Z
+DTEND:20270102T140000Z
+SUMMARY:NEXVOID vs TBD (Qualifiers)
+DESCRIPTION:BLAST Bounty Season 1 2027 - Asian Qualifier (Qualifiers)\nBest
+  of 3\nhttps://www.ron.computer/cs.html
+LOCATION:BLAST Bounty Season 1 2027 - Asian Qualifier
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033027@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270103T070000Z
+DTEND:20270103T100000Z
+SUMMARY:TBD vs TBD (Qualifiers)
+DESCRIPTION:BLAST Bounty Season 1 2027 - Asian Qualifier (Qualifiers)\nBest
+  of 3\nhttps://www.ron.computer/cs.html
+LOCATION:BLAST Bounty Season 1 2027 - Asian Qualifier
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033028@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270103T090000Z
+DTEND:20270103T120000Z
+SUMMARY:TBD vs TBD (Qualifiers)
+DESCRIPTION:BLAST Bounty Season 1 2027 - Asian Qualifier (Qualifiers)\nBest
+  of 3\nhttps://www.ron.computer/cs.html
+LOCATION:BLAST Bounty Season 1 2027 - Asian Qualifier
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033029@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270104T070000Z
+DTEND:20270104T100000Z
+SUMMARY:TBD vs TBD (Qualifiers)
+DESCRIPTION:BLAST Bounty Season 1 2027 - Asian Qualifier (Qualifiers)\nBest
+  of 3\nhttps://www.ron.computer/cs.html
+LOCATION:BLAST Bounty Season 1 2027 - Asian Qualifier
+END:VEVENT
+END:VCALENDAR

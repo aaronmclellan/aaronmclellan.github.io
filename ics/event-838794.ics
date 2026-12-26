@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BLAST Bounty Season 1 2027 - South American Qualifier (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3033016@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270102T150000Z
+DTEND:20270102T180000Z
+SUMMARY:DENDELE CS vs TBD (Qualifiers)
+DESCRIPTION:BLAST Bounty Season 1 2027 - South American Qualifier (Qualifie
+ rs)\nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:BLAST Bounty Season 1 2027 - South American Qualifier
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033017@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270102T180000Z
+DTEND:20270102T210000Z
+SUMMARY:ShindeN vs Turma do Pagode (Qualifiers)
+DESCRIPTION:BLAST Bounty Season 1 2027 - South American Qualifier (Qualifie
+ rs)\nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:BLAST Bounty Season 1 2027 - South American Qualifier
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033018@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270102T210000Z
+DTEND:20270103T000000Z
+SUMMARY:Imperial vs TBD (Qualifiers)
+DESCRIPTION:BLAST Bounty Season 1 2027 - South American Qualifier (Qualifie
+ rs)\nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:BLAST Bounty Season 1 2027 - South American Qualifier
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033019@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270103T000000Z
+DTEND:20270103T030000Z
+SUMMARY:paiN vs tao toma (Qualifiers)
+DESCRIPTION:BLAST Bounty Season 1 2027 - South American Qualifier (Qualifie
+ rs)\nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:BLAST Bounty Season 1 2027 - South American Qualifier
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033020@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270103T210000Z
+DTEND:20270104T000000Z
+SUMMARY:TBD vs TBD (Qualifiers)
+DESCRIPTION:BLAST Bounty Season 1 2027 - South American Qualifier (Qualifie
+ rs)\nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:BLAST Bounty Season 1 2027 - South American Qualifier
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033021@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270104T000000Z
+DTEND:20270104T030000Z
+SUMMARY:TBD vs TBD (Qualifiers)
+DESCRIPTION:BLAST Bounty Season 1 2027 - South American Qualifier (Qualifie
+ rs)\nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:BLAST Bounty Season 1 2027 - South American Qualifier
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033022@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270105T180000Z
+DTEND:20270105T210000Z
+SUMMARY:TBD vs TBD (Qualifiers)
+DESCRIPTION:BLAST Bounty Season 1 2027 - South American Qualifier (Qualifie
+ rs)\nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:BLAST Bounty Season 1 2027 - South American Qualifier
+END:VEVENT
+END:VCALENDAR

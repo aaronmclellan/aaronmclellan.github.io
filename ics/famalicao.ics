@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Famalicão (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3030995@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261216T160000Z
+DTEND:20261216T173000Z
+SUMMARY:Famalicao 1-0 SemperFi
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030999@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261216T183000Z
+DTEND:20261216T200000Z
+SUMMARY:Famalicao 1-0 BIG Academy
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031000@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261216T194500Z
+DTEND:20261216T211500Z
+SUMMARY:Famalicao 1-0 ABT
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031002@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261216T210000Z
+DTEND:20261216T223000Z
+SUMMARY:Rebels vs Famalicao
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031007@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261217T150000Z
+DTEND:20261217T180000Z
+SUMMARY:Famalicao vs Lazer Cats
+DESCRIPTION:Roman Imperium Cup X (Playoffs)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031010@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261218T110000Z
+DTEND:20261218T140000Z
+SUMMARY:Famalicao vs ABT
+DESCRIPTION:Roman Imperium Cup X (Playoffs)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031013@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261218T140000Z
+DTEND:20261218T170000Z
+SUMMARY:Zotix vs Famalicao
+DESCRIPTION:Roman Imperium Cup X (Playoffs)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031015@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261218T180000Z
+DTEND:20261218T210000Z
+SUMMARY:BIG Academy vs Famalicao
+DESCRIPTION:Roman Imperium Cup X (Playoffs)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+END:VCALENDAR

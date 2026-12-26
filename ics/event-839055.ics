@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CyberClash Season 3 (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3033381@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261225T120000Z
+DTEND:20261225T150000Z
+SUMMARY:WW 0-2 LUNTIKI (Playoffs)
+DESCRIPTION:CyberClash Season 3 (Playoffs)\nBest of 3\nhttps://www.ron.comp
+ uter/cs.html
+LOCATION:CyberClash Season 3
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033382@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261225T170000Z
+DTEND:20261225T200000Z
+SUMMARY:Nemesis 0-2 Y27 (Playoffs)
+DESCRIPTION:CyberClash Season 3 (Playoffs)\nBest of 3\nhttps://www.ron.comp
+ uter/cs.html
+LOCATION:CyberClash Season 3
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033409@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261226T120000Z
+DTEND:20261226T150000Z
+SUMMARY:LUNTIKI 0-2 Y27 (Playoffs)
+DESCRIPTION:CyberClash Season 3 (Playoffs)\nBest of 3\nhttps://www.ron.comp
+ uter/cs.html
+LOCATION:CyberClash Season 3
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033410@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261226T150000Z
+DTEND:20261226T180000Z
+SUMMARY:WW 0-2 Nemesis (Playoffs)
+DESCRIPTION:CyberClash Season 3 (Playoffs)\nBest of 3\nhttps://www.ron.comp
+ uter/cs.html
+LOCATION:CyberClash Season 3
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033411@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261227T120000Z
+DTEND:20261227T150000Z
+SUMMARY:LUNTIKI vs Nemesis (Playoffs)
+DESCRIPTION:CyberClash Season 3 (Playoffs)\nBest of 3\nhttps://www.ron.comp
+ uter/cs.html
+LOCATION:CyberClash Season 3
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033412@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261227T150000Z
+DTEND:20261227T180000Z
+SUMMARY:Y27 vs TBD (Playoffs)
+DESCRIPTION:CyberClash Season 3 (Playoffs)\nBest of 3\nhttps://www.ron.comp
+ uter/cs.html
+LOCATION:CyberClash Season 3
+END:VEVENT
+END:VCALENDAR

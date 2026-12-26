@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ESEA Advanced Season 60 - North America (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3033005@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270111T013000Z
+DTEND:20270111T030000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:ESEA Advanced Season 60 - North America (Group Stage)\nBest of 
+ 1\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 60 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033006@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270111T013000Z
+DTEND:20270111T030000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:ESEA Advanced Season 60 - North America (Group Stage)\nBest of 
+ 1\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 60 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033007@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270111T013000Z
+DTEND:20270111T030000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:ESEA Advanced Season 60 - North America (Group Stage)\nBest of 
+ 1\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 60 - North America
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033008@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20270111T013000Z
+DTEND:20270111T030000Z
+SUMMARY:TBD vs TBD (Group Stage)
+DESCRIPTION:ESEA Advanced Season 60 - North America (Group Stage)\nBest of 
+ 1\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA Advanced Season 60 - North America
+END:VEVENT
+END:VCALENDAR

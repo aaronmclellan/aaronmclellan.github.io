@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lazer Cats (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3025757@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261216T090000Z
+DTEND:20261216T103000Z
+SUMMARY:Lazer Cats 1-0 REVENIX
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3025761@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261216T101500Z
+DTEND:20261216T114500Z
+SUMMARY:Lazer Cats 0-0 Astral Authority
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030987@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261216T113000Z
+DTEND:20261216T130000Z
+SUMMARY:Lazer Cats 1-0 NEXT
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030989@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261216T124500Z
+DTEND:20261216T141500Z
+SUMMARY:Lazer Cats vs Zotix
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030991@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261216T140000Z
+DTEND:20261216T153000Z
+SUMMARY:Lazer Cats vs WBT Academy
+DESCRIPTION:Roman Imperium Cup X (Group Stage)\nBest of 1\nhttps://www.ron.
+ computer/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031007@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261217T150000Z
+DTEND:20261217T180000Z
+SUMMARY:Famalicao vs Lazer Cats
+DESCRIPTION:Roman Imperium Cup X (Playoffs)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031009@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261217T180000Z
+DTEND:20261217T210000Z
+SUMMARY:Lazer Cats 0-2 sAw
+DESCRIPTION:Roman Imperium Cup X (Playoffs)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031012@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261218T140000Z
+DTEND:20261218T170000Z
+SUMMARY:Lazer Cats 0-2 BIG Academy
+DESCRIPTION:Roman Imperium Cup X (Playoffs)\nBest of 3\nhttps://www.ron.com
+ puter/cs.html
+LOCATION:Roman Imperium Cup X
+END:VEVENT
+END:VCALENDAR

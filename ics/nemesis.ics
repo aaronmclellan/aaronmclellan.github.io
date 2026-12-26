@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nemesis (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3031565@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261214T140000Z
+DTEND:20261214T170000Z
+SUMMARY:Nemesis 2-1 Sökerorg
+DESCRIPTION:ESL Challenger League Season 52 - Europe Finals (Playoffs)\nBes
+ t of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Europe Finals
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031571@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261214T183500Z
+DTEND:20261214T213500Z
+SUMMARY:Inner Circle Academy 0-2 Nemesis
+DESCRIPTION:ESL Challenger League Season 52 - Europe Finals (Playoffs)\nBes
+ t of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Europe Finals
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031582@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261216T140000Z
+DTEND:20261216T170000Z
+SUMMARY:Nemesis 1-2 Magic
+DESCRIPTION:ESL Challenger League Season 52 - Europe Finals (Playoffs)\nBes
+ t of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Europe Finals
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3031586@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261216T184500Z
+DTEND:20261216T214500Z
+SUMMARY:Sökerorg 2-1 Nemesis
+DESCRIPTION:ESL Challenger League Season 52 - Europe Finals (Playoffs)\nBes
+ t of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESL Challenger League Season 52 - Europe Finals
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033382@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261225T170000Z
+DTEND:20261225T200000Z
+SUMMARY:Nemesis 0-2 Y27
+DESCRIPTION:CyberClash Season 3 (Playoffs)\nBest of 3\nhttps://www.ron.comp
+ uter/cs.html
+LOCATION:CyberClash Season 3
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033410@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261226T150000Z
+DTEND:20261226T180000Z
+SUMMARY:WW 0-2 Nemesis
+DESCRIPTION:CyberClash Season 3 (Playoffs)\nBest of 3\nhttps://www.ron.comp
+ uter/cs.html
+LOCATION:CyberClash Season 3
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3033411@aaronmclellan.github.io
+DTSTAMP:20261226T190759Z
+DTSTART:20261227T120000Z
+DTEND:20261227T150000Z
+SUMMARY:LUNTIKI vs Nemesis
+DESCRIPTION:CyberClash Season 3 (Playoffs)\nBest of 3\nhttps://www.ron.comp
+ uter/cs.html
+LOCATION:CyberClash Season 3
+END:VEVENT
+END:VCALENDAR
