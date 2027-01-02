@@ -1,0 +1,149 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:United21 Christmas Cup Season 2 (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3034649@aaronmclellan.github.io
+DTSTAMP:20270102T115417Z
+DTSTART:20261229T114000Z
+DTEND:20261229T144000Z
+SUMMARY:Prestige Academy 0-2 Bad Beavers (Playoffs)
+DESCRIPTION:United21 Christmas Cup Season 2 (Playoffs)\nBest of 3\nhttps://
+ www.ron.computer/cs.html
+LOCATION:United21 Christmas Cup Season 2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030687@aaronmclellan.github.io
+DTSTAMP:20270102T115417Z
+DTSTART:20261229T140000Z
+DTEND:20261229T170000Z
+SUMMARY:NEXT 0-2 EAC (Playoffs)
+DESCRIPTION:United21 Christmas Cup Season 2 (Playoffs)\nBest of 3\nhttps://
+ www.ron.computer/cs.html
+LOCATION:United21 Christmas Cup Season 2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030688@aaronmclellan.github.io
+DTSTAMP:20270102T115417Z
+DTSTART:20261229T163000Z
+DTEND:20261229T193000Z
+SUMMARY:KOMANDA 2-0 Fortress (Playoffs)
+DESCRIPTION:United21 Christmas Cup Season 2 (Playoffs)\nBest of 3\nhttps://
+ www.ron.computer/cs.html
+LOCATION:United21 Christmas Cup Season 2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030689@aaronmclellan.github.io
+DTSTAMP:20270102T115417Z
+DTSTART:20261230T090000Z
+DTEND:20261230T120000Z
+SUMMARY:Toobisie 2-0 Balu Team (Playoffs)
+DESCRIPTION:United21 Christmas Cup Season 2 (Playoffs)\nBest of 3\nhttps://
+ www.ron.computer/cs.html
+LOCATION:United21 Christmas Cup Season 2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030690@aaronmclellan.github.io
+DTSTAMP:20270102T115417Z
+DTSTART:20261230T113000Z
+DTEND:20261230T143000Z
+SUMMARY:Passion UA AC 2-0 HDC Lab (Playoffs)
+DESCRIPTION:United21 Christmas Cup Season 2 (Playoffs)\nBest of 3\nhttps://
+ www.ron.computer/cs.html
+LOCATION:United21 Christmas Cup Season 2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030691@aaronmclellan.github.io
+DTSTAMP:20270102T115417Z
+DTSTART:20261230T140000Z
+DTEND:20261230T170000Z
+SUMMARY:South Park 1-1 WIMOK (Playoffs)
+DESCRIPTION:United21 Christmas Cup Season 2 (Playoffs)\nBest of 3\nhttps://
+ www.ron.computer/cs.html
+LOCATION:United21 Christmas Cup Season 2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030692@aaronmclellan.github.io
+DTSTAMP:20270102T115417Z
+DTSTART:20261230T164000Z
+DTEND:20261230T194000Z
+SUMMARY:OLDMIX 1-2 ThechampionGG (Playoffs)
+DESCRIPTION:United21 Christmas Cup Season 2 (Playoffs)\nBest of 3\nhttps://
+ www.ron.computer/cs.html
+LOCATION:United21 Christmas Cup Season 2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030693@aaronmclellan.github.io
+DTSTAMP:20270102T115417Z
+DTSTART:20270103T090000Z
+DTEND:20270103T120000Z
+SUMMARY:PCIFIC vs Bad Beavers (Playoffs)
+DESCRIPTION:United21 Christmas Cup Season 2 (Playoffs)\nBest of 3\nhttps://
+ www.ron.computer/cs.html
+LOCATION:United21 Christmas Cup Season 2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030694@aaronmclellan.github.io
+DTSTAMP:20270102T115417Z
+DTSTART:20270103T113000Z
+DTEND:20270103T143000Z
+SUMMARY:EAC vs KOMANDA (Playoffs)
+DESCRIPTION:United21 Christmas Cup Season 2 (Playoffs)\nBest of 3\nhttps://
+ www.ron.computer/cs.html
+LOCATION:United21 Christmas Cup Season 2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030695@aaronmclellan.github.io
+DTSTAMP:20270102T115417Z
+DTSTART:20270103T140000Z
+DTEND:20270103T170000Z
+SUMMARY:Toobisie vs Passion UA AC (Playoffs)
+DESCRIPTION:United21 Christmas Cup Season 2 (Playoffs)\nBest of 3\nhttps://
+ www.ron.computer/cs.html
+LOCATION:United21 Christmas Cup Season 2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030696@aaronmclellan.github.io
+DTSTAMP:20270102T115417Z
+DTSTART:20270103T163000Z
+DTEND:20270103T193000Z
+SUMMARY:WIMOK vs ThechampionGG (Playoffs)
+DESCRIPTION:United21 Christmas Cup Season 2 (Playoffs)\nBest of 3\nhttps://
+ www.ron.computer/cs.html
+LOCATION:United21 Christmas Cup Season 2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030697@aaronmclellan.github.io
+DTSTAMP:20270102T115417Z
+DTSTART:20270104T090000Z
+DTEND:20270104T120000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:United21 Christmas Cup Season 2 (Playoffs)\nBest of 3\nhttps://
+ www.ron.computer/cs.html
+LOCATION:United21 Christmas Cup Season 2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030698@aaronmclellan.github.io
+DTSTAMP:20270102T115417Z
+DTSTART:20270104T113000Z
+DTEND:20270104T143000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:United21 Christmas Cup Season 2 (Playoffs)\nBest of 3\nhttps://
+ www.ron.computer/cs.html
+LOCATION:United21 Christmas Cup Season 2
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3030699@aaronmclellan.github.io
+DTSTAMP:20270102T115417Z
+DTSTART:20270105T090000Z
+DTEND:20270105T120000Z
+SUMMARY:TBD vs TBD (Playoffs)
+DESCRIPTION:United21 Christmas Cup Season 2 (Playoffs)\nBest of 3\nhttps://
+ www.ron.computer/cs.html
+LOCATION:United21 Christmas Cup Season 2
+END:VEVENT
+END:VCALENDAR

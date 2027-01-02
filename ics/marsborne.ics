@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CS2 Pro Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Marsborne (CS2)
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cs2-3032390@aaronmclellan.github.io
+DTSTAMP:20270102T115417Z
+DTSTART:20261220T010000Z
+DTEND:20261220T040000Z
+SUMMARY:Marsborne 2-0 feet67
+DESCRIPTION:ESEA League Season 59 - North America Super Playoffs (Playoffs)
+ \nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - North America Super Playoffs
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-3032997@aaronmclellan.github.io
+DTSTAMP:20270102T115417Z
+DTSTART:20261221T013000Z
+DTEND:20261221T043000Z
+SUMMARY:Marsborne 2-0 FarmVille
+DESCRIPTION:ESEA League Season 59 - North America Super Playoffs (Playoffs)
+ \nBest of 3\nhttps://www.ron.computer/cs.html
+LOCATION:ESEA League Season 59 - North America Super Playoffs
+END:VEVENT
+END:VCALENDAR
